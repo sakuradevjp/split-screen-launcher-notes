@@ -27,6 +27,7 @@ LOCALES = [
     ("hi-IN",  "hi",     "hi",     "हिन्दी",              "ltr", "hi"),
     ("th",     "th",     "th",     "ไทย",               "ltr", "th"),
     ("vi",     "vi",     "vi",     "Tiếng Việt",        "ltr", "vi"),
+    ("id",     "id",     "id",     "Bahasa Indonesia",  "ltr", "id"),
 ]
 
 # Small UI strings keyed by hreflang code.
@@ -61,4 +62,6 @@ UI = {
               "REVIEWS_HEADING": "เสียงจากผู้ใช้", "REVIEWS_MORE": "ดูรีวิวเพิ่มเติม", "REVIEWS_SOURCE": "จาก Google Play", "VIDEO_HEADING": "ดูการสาธิต"},
     "vi":    {"CTA_GET": "Tải trên Google Play",  "CTA_NOTES": "Ghi chú nhà phát triển","FINAL_CTA_LEAD": "Miễn phí, không quảng cáo. Hãy thử trên Google Play.",
               "REVIEWS_HEADING": "Người dùng nói gì", "REVIEWS_MORE": "Xem thêm đánh giá", "REVIEWS_SOURCE": "qua Google Play", "VIDEO_HEADING": "Xem video demo"},
+    "id":    {"CTA_GET": "Temukan di Google Play", "CTA_NOTES": "Catatan developer", "FINAL_CTA_LEAD": "Gratis, tanpa iklan. Coba di Google Play.",
+              "REVIEWS_HEADING": "Kata pengguna", "REVIEWS_MORE": "Lihat ulasan lainnya", "REVIEWS_SOURCE": "melalui Google Play", "VIDEO_HEADING": "Lihat cara kerjanya"},
 }

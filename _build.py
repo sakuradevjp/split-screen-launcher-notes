@@ -253,6 +253,7 @@ DATE_FORMATS = {
     "hi":    "%-d %b %Y",
     "th":    "%-d %b %Y",
     "vi":    "%-d %b %Y",
+    "id":    "%-d %b %Y",
 }
 
 # Localized short month names (3-letter style). Python's strftime("%b")
@@ -281,6 +282,8 @@ MONTH_NAMES_SHORT = {
               "ก.ค.", "ส.ค.", "ก.ย.", "ต.ค.", "พ.ย.", "ธ.ค."],
     "vi":    ["thg 1", "thg 2", "thg 3", "thg 4", "thg 5", "thg 6",
               "thg 7", "thg 8", "thg 9", "thg 10", "thg 11", "thg 12"],
+    "id":    ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun",
+              "Jul", "Agu", "Sep", "Okt", "Nov", "Des"],
 }
 
 

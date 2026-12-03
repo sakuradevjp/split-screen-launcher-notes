@@ -24,6 +24,7 @@ LOCALES = [
     ("hi",    "ltr", "sakuradev से और",                "हर Android सूचना सहेजें — फ़ोटो सहित",                      "sakuradev के सभी ऐप",                "Windows और Android के लिए इंडी ऐप"),
     ("th",    "ltr", "เพิ่มเติมจาก sakuradev",          "บันทึกการแจ้งเตือน Android ทุกรายการ — รวมถึงรูปภาพ",        "แอปทั้งหมดของ sakuradev",            "แอปอินดี้สำหรับ Windows และ Android"),
     ("vi",    "ltr", "Thêm từ sakuradev",             "Lưu mọi thông báo Android — bao gồm cả ảnh",            "Tất cả ứng dụng của sakuradev",     "Ứng dụng indie cho Windows & Android"),
+    ("id",    "ltr", "Lainnya dari sakuradev",        "Simpan semua notifikasi Android — termasuk foto",       "Semua aplikasi sakuradev",          "Aplikasi indie untuk Windows &amp; Android"),
 ]
 
 MARKER = 'aria-label="More from sakuradev"'
