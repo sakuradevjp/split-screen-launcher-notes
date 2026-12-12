@@ -167,6 +167,7 @@
     <ol>
       <li><a href="#background">Contexto: por que o "App Pair" importa no Android</a></li>
       <li><a href="#what-is">O que o Split Screen Launcher de fato faz</a></li>
+      <li><a href="#guides">Dicas práticas de uso</a></li>
       <li><a href="#sideedge">SideEdge — abra seus pares sem sair do app em uso</a></li>
       <li><a href="#app-pair-alternative">Uma alternativa ao App Pair da Samsung para o Pixel</a></li>
       <li><a href="#android15">O problema do Android 15/16 — e por que a maioria dos rivais caiu</a></li>
@@ -218,6 +219,44 @@
       <li><strong>Gmail + Slack</strong> — triagem de trabalho</li>
       <li><strong>Calculadora + Chrome</strong> — comparando preços em várias abas</li>
     </ul>
+    <h3>Backup e exportação</h3>
+    <p>Um detalhe fácil de ignorar e que merece destaque: os dados dos pares podem ser exportados para um arquivo de backup. Parece banal, mas vários concorrentes da categoria guardam os pares no armazenamento privado do app, sem caminho de exportação — trocar de aparelho significa refazer todos os pares à mão. Fizemos do backup/restauração um recurso de primeira classe justamente para que uma migração de Pixel para Pixel restaure todo o conjunto em segundos.</p>
+    <h3>Uma tela inicial limpa</h3>
+    <p>Outra escolha de design que vale deixar clara desde já: por padrão, <strong>os pares vivem dentro do próprio app — não são criados ícones na tela inicial</strong>. O motivo é, em parte, simplicidade (a tela inicial não fica poluída por ícones de pares) e, em parte, arquitetural — o app não fica amarrado a lançadores específicos (Pixel, Nova etc.). Como dissemos na seção 3, lançadores que dependem de atalhos são justamente os que tendem a quebrar nas transições para Android 15 e 16; manter tudo dentro do app deixa a migração de aparelho para aparelho mais tranquila.</p>
+    <p>Uma ação opcional para fixar pares na tela inicial permite que usuários Pro abram um par com um único toque direto da tela de início. Quisemos preservar a postura original de "tela inicial enxuta" e, ao mesmo tempo, atender à necessidade de "quero abrir a tela dividida direto de um ícone na tela inicial". O ícone exibido na tela inicial empilha verticalmente os dois ícones dos apps, de modo que o par se diferencia visualmente dos ícones comuns do lançador.</p>
+    <h3>Orientação da tela por par</h3>
+    <p>
+      Tocar no ícone ao lado do menu ⋮ de um par alterna a orientação da tela desse par.
+    </p>
+    <ul style="padding-left:20px;margin-bottom:18px;">
+      <li><strong>Desativada</strong> — padrão; o ícone aparece apagado</li>
+      <li><strong>Rotação automática</strong> — acompanha a posição em que você segura o aparelho</li>
+      <li><strong>Bloqueio de retrato</strong></li>
+      <li><strong>Bloqueio de paisagem</strong></li>
+    </ul>
+    <p>
+      Onde cada opção faz sentido:
+    </p>
+    <ul style="padding-left:20px;margin-bottom:18px;">
+      <li><strong>YouTube + X fixados em paisagem</strong> — a divisão já abre em paisagem assim que você toca</li>
+      <li><strong>Maps + música fixados em retrato</strong> — permanece em retrato mesmo com o suporte do carro inclinado</li>
+    </ul>
+  </section>
+
+  <!-- guides-cards -->
+  <section id="guides">
+    <h2>Dicas práticas de uso</h2>
+    <p>Combinado com outros apps e recursos do Android, o modo de tela dividida rende ainda mais.</p>
+    <h3>Três telas com um vídeo do YouTube</h3>
+    <a href="three-screens/" style="display:flex; gap:18px; align-items:center; padding:16px; border:1px solid #cbd5e1; border-radius:12px; background:#fff; text-decoration:none; color:inherit; box-shadow:0 2px 8px rgba(15,23,42,0.06);">
+      <img src="../assets/three-screens/hero.webp" alt="Celular Android mostrando três telas: uma janelinha do YouTube e dois apps em tela dividida, um em cima e outro embaixo" style="width:88px; height:auto; border-radius:8px; flex-shrink:0; margin:0; box-shadow:0 2px 6px rgba(0,0,0,0.12);">
+      <span>
+        <span style="display:block; font-size:19px; font-weight:700; color:var(--text); margin-bottom:6px;">Como usar três apps ao mesmo tempo no Android</span>
+        <span style="display:block; font-size:15px; color:#475569; line-height:1.6;">Como assistir ao YouTube em uma janelinha enquanto dois apps ficam um sobre o outro.</span>
+        <span style="display:inline-block; margin-top:8px; font-size:14px; font-weight:600; color:#3A7AFE;">Ler →</span>
+      </span>
+    </a>
+    <h3>Usar no carro</h3>
     <p>Um caso de uso que não imaginávamos: o carro. Um usuário nos contou que roda o Split Screen Launcher na central multimídia Android com IA do veículo dele, pareando <strong>Maps + Spotify</strong> para navegação com música — e trocando para <strong>Maps + Netflix</strong> para quem está no banco do carona. Como abrir um par é um único toque, isso combina muito melhor com a central do carro do que ficar segurando os botões pelo menu de recentes.</p>
     <div class="callout">
       <strong>Para quem usa em central multimídia de carro:</strong> No Android 12 e anteriores, a tela dividida usa o Serviço de Acessibilidade. Em algumas centrais multimídia de carro, a Acessibilidade acaba sendo desativada toda vez que o aparelho desliga por completo, então talvez seja preciso ativá-la de novo a cada vez. No Android 12L ou mais novo, a tela dividida funciona sem o Serviço de Acessibilidade. Aproveite o teste gratuito para conferir se tudo continua funcionando depois que a central ficou desligada durante a noite.
@@ -263,32 +302,17 @@
         <figcaption>Você escolhe o par salvo que quer abrir.</figcaption>
       </figure>
     </div>
-    <h3>Backup e exportação</h3>
-    <p>Um detalhe fácil de ignorar e que merece destaque: os dados dos pares podem ser exportados para um arquivo de backup. Parece banal, mas vários concorrentes da categoria guardam os pares no armazenamento privado do app, sem caminho de exportação — trocar de aparelho significa refazer todos os pares à mão. Fizemos do backup/restauração um recurso de primeira classe justamente para que uma migração de Pixel para Pixel restaure todo o conjunto em segundos.</p>
-    <h3>Uma tela inicial limpa</h3>
-    <p>Outra escolha de design que vale deixar clara desde já: por padrão, <strong>os pares vivem dentro do próprio app — não são criados ícones na tela inicial</strong>. O motivo é, em parte, simplicidade (a tela inicial não fica poluída por ícones de pares) e, em parte, arquitetural — o app não fica amarrado a lançadores específicos (Pixel, Nova etc.). Como dissemos na seção 3, lançadores que dependem de atalhos são justamente os que tendem a quebrar nas transições para Android 15 e 16; manter tudo dentro do app deixa a migração de aparelho para aparelho mais tranquila.</p>
-    <p>Uma ação opcional para fixar pares na tela inicial permite que usuários Pro abram um par com um único toque direto da tela de início. Quisemos preservar a postura original de "tela inicial enxuta" e, ao mesmo tempo, atender à necessidade de "quero abrir a tela dividida direto de um ícone na tela inicial". O ícone exibido na tela inicial empilha verticalmente os dois ícones dos apps, de modo que o par se diferencia visualmente dos ícones comuns do lançador.</p>
-    <h3>Orientação da tela por par</h3>
+    <h3>Dois do mesmo app lado a lado</h3>
     <p>
-      Tocar no ícone ao lado do menu ⋮ de um par alterna a orientação da tela desse par.
+      Também é possível criar um par com o mesmo app em cima e embaixo. Você pode abrir dois Chrome para comparar páginas diferentes, ou deixar duas notas do Google Keep lado a lado (a partir da versão 3.1.20, no Android 12L ou superior).
     </p>
-    <ul style="padding-left:20px;margin-bottom:18px;">
-      <li><strong>Desativada</strong> — padrão; o ícone aparece apagado</li>
-      <li><strong>Rotação automática</strong> — acompanha a posição em que você segura o aparelho</li>
-      <li><strong>Bloqueio de retrato</strong></li>
-      <li><strong>Bloqueio de paisagem</strong></li>
-    </ul>
     <p>
-      Onde cada opção faz sentido:
+      Testamos o funcionamento com Chrome, Google Keep, Documentos Google e Planilhas Google. Em alguns apps, a segunda janela não abre e só uma janela em tela cheia é aberta. E, mesmo quando as duas abrem, não podemos garantir o comportamento dentro do app.
     </p>
-    <ul style="padding-left:20px;margin-bottom:18px;">
-      <li><strong>YouTube + X fixados em paisagem</strong> — a divisão já abre em paisagem assim que você toca</li>
-      <li><strong>Maps + música fixados em retrato</strong> — permanece em retrato mesmo com o suporte do carro inclinado</li>
-    </ul>
-    <!-- three-screens-link -->
-    <p style="margin-top: 24px; padding: 14px 18px; background: #EFF6FF; border-radius: 8px;">
-      ▶ <a href="three-screens/" style="font-weight: 600;">Como usar três apps ao mesmo tempo no Android</a>
-    </p>
+    <figure>
+      <img src="../assets/same-app/chrome-x2.webp" alt="Dois Chrome abertos um em cima do outro, com uma página sobre Quioto em cima e outra sobre Osaka embaixo" style="max-width:560px; box-shadow:none;">
+      <figcaption>Ao abrir o par, o Chrome aparece duas vezes, uma em cima e outra embaixo. Exemplo: Quioto em cima e Osaka embaixo, para comparar.</figcaption>
+    </figure>
   </section>
 
   <section id="sideedge">

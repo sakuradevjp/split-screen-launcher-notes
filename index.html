@@ -453,6 +453,7 @@
     <ol>
       <li><a href="#background">Background: why "App Pair" matters on Android</a></li>
       <li><a href="#what-is">What Split Screen Launcher actually does</a></li>
+      <li><a href="#guides">Handy ways to use it</a></li>
       <li><a href="#sideedge">SideEdge — launch your pairs without leaving the app you're using</a></li>
       <li><a href="#app-pair-alternative">A Samsung App Pair alternative for Pixel</a></li>
       <li><a href="#android15">The Android 15/16 problem — and why most competitors broke</a></li>
@@ -522,6 +523,50 @@
       <li><strong>Gmail + Slack</strong> — work triage</li>
       <li><strong>Calculator + Chrome</strong> — comparing prices across tabs</li>
     </ul>
+    <h3>Backup and export</h3>
+    <p>
+      One detail worth calling out because it's easy to miss: pair data exports to a backup file. That sounds trivial, but several competing apps in this category store their pairs in app-private storage with no export path — switching phones means rebuilding every pair by hand. We made the backup/restore a first-class feature precisely so a Pixel-to-Pixel migration restores the full set in seconds.
+    </p>
+    <h3>A clean home screen</h3>
+    <p>
+      And another design choice worth noting up front: by default, <strong>pairs live inside the app — no home-screen icons are created</strong>. The reason is partly to keep things simple (the home screen doesn't get cluttered with pair icons) and partly architectural — the app isn't tied to specific launchers (Pixel, Nova, etc.). As noted in section 3, shortcut-dependent launchers are exactly the kind that tend to break across Android 15 and 16 transitions; staying inside the app makes phone-to-phone migration smoother.
+    </p>
+    <p>
+      An optional pin-to-home action lets Pro users launch a pair with a single tap straight from the home screen. We wanted to keep the original "keep the home screen simple" posture intact while still answering the "I want to launch the split right from a home icon" need. The icon shown on home stacks the two app icons vertically, so the pair stays visually distinct from regular launcher icons.
+    </p>
+    <h3>Per-pair screen orientation</h3>
+    <p>
+      Tapping the icon next to a pair's ⋮ menu cycles that pair's screen orientation.
+    </p>
+    <ul style="padding-left: 20px; margin-bottom: 18px;">
+      <li><strong>Off</strong> — the default; the icon is dimmed</li>
+      <li><strong>Auto-rotate</strong> — follows how you hold the device</li>
+      <li><strong>Portrait lock</strong></li>
+      <li><strong>Landscape lock</strong></li>
+    </ul>
+    <p>
+      Where each one earns its place:
+    </p>
+    <ul style="padding-left: 20px; margin-bottom: 18px;">
+      <li><strong>YouTube + X locked to landscape</strong> — the split opens in landscape from the moment you tap</li>
+      <li><strong>Maps + music locked to portrait</strong> — stays portrait even when the car mount tilts</li>
+    </ul>
+  </section>
+
+  <!-- guides-cards -->
+  <section id="guides">
+    <h2>Handy ways to use it</h2>
+    <p>Combined with other apps and Android features, split screen can do a lot more.</p>
+    <h3>Three screens while watching YouTube</h3>
+    <a href="three-screens/" style="display:flex; gap:18px; align-items:center; padding:16px; border:1px solid #cbd5e1; border-radius:12px; background:#fff; text-decoration:none; color:inherit; box-shadow:0 2px 8px rgba(15,23,42,0.06);">
+      <img src="assets/three-screens/hero.webp" alt="An Android phone showing three screens: a YouTube picture-in-picture window and two apps split top and bottom" style="width:88px; height:auto; border-radius:8px; flex-shrink:0; margin:0; box-shadow:0 2px 6px rgba(0,0,0,0.12);">
+      <span>
+        <span style="display:block; font-size:19px; font-weight:700; color:var(--text); margin-bottom:6px;">How to Use Three Apps at Once on Android</span>
+        <span style="display:block; font-size:15px; color:#475569; line-height:1.6;">How to play YouTube in a small window while keeping two apps stacked top and bottom.</span>
+        <span style="display:inline-block; margin-top:8px; font-size:14px; font-weight:600; color:#3A7AFE;">Read →</span>
+      </span>
+    </a>
+    <h3>Using it in a car</h3>
     <p>
       One use case we didn't anticipate: the car. A user told us they run Split Screen Launcher on the Android AI box in their vehicle, pairing <strong>Maps + Spotify</strong> for navigation with music — and switching to <strong>Maps + Netflix</strong> for whoever's in the passenger seat. Because launching a pair is a single tap, it suits a car head-unit far better than long-pressing through the recents menu.
     </p>
@@ -569,38 +614,17 @@
         <figcaption>Pick the saved pair you want to launch.</figcaption>
       </figure>
     </div>
-    <h3>Backup and export</h3>
+    <h3>Two of the same app, side by side</h3>
     <p>
-      One detail worth calling out because it's easy to miss: pair data exports to a backup file. That sounds trivial, but several competing apps in this category store their pairs in app-private storage with no export path — switching phones means rebuilding every pair by hand. We made the backup/restore a first-class feature precisely so a Pixel-to-Pixel migration restores the full set in seconds.
-    </p>
-    <h3>A clean home screen</h3>
-    <p>
-      And another design choice worth noting up front: by default, <strong>pairs live inside the app — no home-screen icons are created</strong>. The reason is partly to keep things simple (the home screen doesn't get cluttered with pair icons) and partly architectural — the app isn't tied to specific launchers (Pixel, Nova, etc.). As noted in section 3, shortcut-dependent launchers are exactly the kind that tend to break across Android 15 and 16 transitions; staying inside the app makes phone-to-phone migration smoother.
+      You can also make a pair with the same app on both the top and the bottom. For example, open two Chrome windows to compare different pages, or put two Google Keep notes next to each other (version 3.1.20 or later, Android 12L or later).
     </p>
     <p>
-      An optional pin-to-home action lets Pro users launch a pair with a single tap straight from the home screen. We wanted to keep the original "keep the home screen simple" posture intact while still answering the "I want to launch the split right from a home icon" need. The icon shown on home stacks the two app icons vertically, so the pair stays visually distinct from regular launcher icons.
+      We have checked this with Chrome, Google Keep, Google Docs, and Google Sheets. With some apps, the second window does not open and only one app opens in full screen. Even when two windows do open, we cannot guarantee how the app behaves inside them.
     </p>
-    <h3>Per-pair screen orientation</h3>
-    <p>
-      Tapping the icon next to a pair's ⋮ menu cycles that pair's screen orientation.
-    </p>
-    <ul style="padding-left: 20px; margin-bottom: 18px;">
-      <li><strong>Off</strong> — the default; the icon is dimmed</li>
-      <li><strong>Auto-rotate</strong> — follows how you hold the device</li>
-      <li><strong>Portrait lock</strong></li>
-      <li><strong>Landscape lock</strong></li>
-    </ul>
-    <p>
-      Where each one earns its place:
-    </p>
-    <ul style="padding-left: 20px; margin-bottom: 18px;">
-      <li><strong>YouTube + X locked to landscape</strong> — the split opens in landscape from the moment you tap</li>
-      <li><strong>Maps + music locked to portrait</strong> — stays portrait even when the car mount tilts</li>
-    </ul>
-    <!-- three-screens-link -->
-    <p style="margin-top: 24px; padding: 14px 18px; background: #EFF6FF; border-radius: 8px;">
-      ▶ <a href="three-screens/" style="font-weight: 600;">How to Use Three Apps at Once on Android</a>
-    </p>
+    <figure>
+      <img src="assets/same-app/chrome-x2.webp" alt="Two Chrome windows open one above the other, with a Kyoto page on top and an Osaka page below" style="max-width:560px; box-shadow:none;">
+      <figcaption>Opening the pair shows two Chrome windows, top and bottom. Here, Kyoto is open on top and Osaka below, so the two can be compared.</figcaption>
+    </figure>
   </section>
 
   <section id="sideedge">

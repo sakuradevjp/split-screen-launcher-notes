@@ -167,6 +167,7 @@
     <ol>
       <li><a href="#background">Contesto: perché "App Pair" conta su Android</a></li>
       <li><a href="#what-is">Cosa fa davvero Split Screen Launcher</a></li>
+      <li><a href="#guides">Modi pratici per usarla</a></li>
       <li><a href="#sideedge">SideEdge — lancia le tue coppie senza uscire dall'app in uso</a></li>
       <li><a href="#app-pair-alternative">Un'alternativa all'App Pair di Samsung per Pixel</a></li>
       <li><a href="#android15">Il problema Android 15/16 — e perché molti concorrenti si sono rotti</a></li>
@@ -218,6 +219,44 @@
       <li><strong>Gmail + Slack</strong> — smistamento lavoro</li>
       <li><strong>Calcolatrice + Chrome</strong> — confronto prezzi tra schede</li>
     </ul>
+    <h3>Backup ed esportazione</h3>
+    <p>Un dettaglio facile da perdere ma che vale la pena sottolineare: i dati delle coppie si esportano in un file di backup. Sembra banale, ma diversi concorrenti della categoria conservano le coppie nello storage privato dell'app senza alcun percorso di esportazione — cambiare telefono significa ricostruire ogni coppia a mano. Abbiamo fatto di backup/ripristino una funzione di prima classe proprio perché una migrazione Pixel verso Pixel recuperi l'intero set in pochi secondi.</p>
+    <h3>Una schermata iniziale pulita</h3>
+    <p>Vale la pena segnalare subito un'altra scelta di design: per impostazione predefinita, <strong>le coppie vivono dentro l'app — non vengono create icone nella schermata iniziale</strong>. Il motivo è in parte semplicità (la schermata iniziale non si riempie di icone di coppie) e in parte architetturale: l'app non resta legata a un launcher specifico (Pixel, Nova ecc.). Come detto nella sezione 3, i launcher che dipendono dalle scorciatoie sono proprio quelli che tendono a rompersi nelle transizioni ad Android 15 e 16; restare dentro l'app rende più fluido il passaggio da un telefono all'altro.</p>
+    <p>Un'azione opzionale per fissare una coppia in home consente agli utenti Pro di lanciare una coppia con un singolo tocco direttamente dalla schermata iniziale. Volevamo mantenere intatta la postura originale di "schermata iniziale semplice" e allo stesso tempo rispondere all'esigenza di "voglio lanciare lo schermo diviso direttamente da un'icona in home". L'icona mostrata in home impila verticalmente le due icone delle app, così la coppia resta visivamente distinta dalle normali icone del launcher.</p>
+    <h3>Orientamento dello schermo per singola coppia</h3>
+    <p>
+      Toccando l'icona accanto al menu ⋮ di una coppia, l'orientamento dello schermo di quella coppia passa alla modalità successiva.
+    </p>
+    <ul style="padding-left:20px;margin-bottom:18px;">
+      <li><strong>Disattivato</strong> — l'impostazione predefinita; l'icona appare sbiadita</li>
+      <li><strong>Rotazione automatica</strong> — segue il modo in cui tieni il dispositivo</li>
+      <li><strong>Blocco verticale</strong></li>
+      <li><strong>Blocco orizzontale</strong></li>
+    </ul>
+    <p>
+      Ecco dove ciascuna modalità torna utile:
+    </p>
+    <ul style="padding-left:20px;margin-bottom:18px;">
+      <li><strong>YouTube + X bloccati in orizzontale</strong> — la divisione si apre già in orizzontale non appena tocchi</li>
+      <li><strong>Maps + musica bloccati in verticale</strong> — resta verticale anche se il supporto in auto si inclina</li>
+    </ul>
+  </section>
+
+  <!-- guides-cards -->
+  <section id="guides">
+    <h2>Modi pratici per usarla</h2>
+    <p>Abbinata ad altre app e funzioni di Android, lo schermo diviso offre ancora più possibilità.</p>
+    <h3>Tre schermate con YouTube in finestra mobile</h3>
+    <a href="three-screens/" style="display:flex; gap:18px; align-items:center; padding:16px; border:1px solid #cbd5e1; border-radius:12px; background:#fff; text-decoration:none; color:inherit; box-shadow:0 2px 8px rgba(15,23,42,0.06);">
+      <img src="../assets/three-screens/hero.webp" alt="Smartphone Android con la finestra mobile di YouTube e due app divise in alto e in basso, per un totale di tre schermate" style="width:88px; height:auto; border-radius:8px; flex-shrink:0; margin:0; box-shadow:0 2px 6px rgba(0,0,0,0.12);">
+      <span>
+        <span style="display:block; font-size:19px; font-weight:700; color:var(--text); margin-bottom:6px;">Come usare tre app contemporaneamente su Android</span>
+        <span style="display:block; font-size:15px; color:#475569; line-height:1.6;">Come guardare YouTube in una piccola finestra mentre tieni due app una sopra l'altra.</span>
+        <span style="display:inline-block; margin-top:8px; font-size:14px; font-weight:600; color:#3A7AFE;">Leggi →</span>
+      </span>
+    </a>
+    <h3>Usarla in auto</h3>
     <p>Un caso d'uso che non avevamo previsto: l'auto. Un utente ci ha raccontato di usare Split Screen Launcher sull'AI box Android del proprio veicolo, abbinando <strong>Maps + Spotify</strong> per la navigazione con la musica — e passando a <strong>Maps + Netflix</strong> per chi siede sul sedile del passeggero. Dato che lanciare una coppia è un singolo tocco, si adatta a un sistema di infotainment molto meglio del tenere premuto nel menu delle Recenti.</p>
     <div class="callout">
       <strong>Se la usi su un'autoradio:</strong> Su Android 12 e versioni precedenti, lo schermo diviso usa il Servizio di Accessibilità. Su alcune autoradio i servizi di accessibilità vengono disattivati a ogni spegnimento completo, quindi potrebbe essere necessario riattivarlo ogni volta. Su Android 12L o successivi, lo schermo diviso funziona senza il Servizio di Accessibilità. Usa la prova gratuita per verificare che funzioni ancora dopo che l'autoradio è rimasta spenta tutta la notte.
@@ -259,32 +298,17 @@
         <figcaption>Scegli la coppia salvata che vuoi avviare.</figcaption>
       </figure>
     </div>
-    <h3>Backup ed esportazione</h3>
-    <p>Un dettaglio facile da perdere ma che vale la pena sottolineare: i dati delle coppie si esportano in un file di backup. Sembra banale, ma diversi concorrenti della categoria conservano le coppie nello storage privato dell'app senza alcun percorso di esportazione — cambiare telefono significa ricostruire ogni coppia a mano. Abbiamo fatto di backup/ripristino una funzione di prima classe proprio perché una migrazione Pixel verso Pixel recuperi l'intero set in pochi secondi.</p>
-    <h3>Una schermata iniziale pulita</h3>
-    <p>Vale la pena segnalare subito un'altra scelta di design: per impostazione predefinita, <strong>le coppie vivono dentro l'app — non vengono create icone nella schermata iniziale</strong>. Il motivo è in parte semplicità (la schermata iniziale non si riempie di icone di coppie) e in parte architetturale: l'app non resta legata a un launcher specifico (Pixel, Nova ecc.). Come detto nella sezione 3, i launcher che dipendono dalle scorciatoie sono proprio quelli che tendono a rompersi nelle transizioni ad Android 15 e 16; restare dentro l'app rende più fluido il passaggio da un telefono all'altro.</p>
-    <p>Un'azione opzionale per fissare una coppia in home consente agli utenti Pro di lanciare una coppia con un singolo tocco direttamente dalla schermata iniziale. Volevamo mantenere intatta la postura originale di "schermata iniziale semplice" e allo stesso tempo rispondere all'esigenza di "voglio lanciare lo schermo diviso direttamente da un'icona in home". L'icona mostrata in home impila verticalmente le due icone delle app, così la coppia resta visivamente distinta dalle normali icone del launcher.</p>
-    <h3>Orientamento dello schermo per singola coppia</h3>
+    <h3>Due finestre della stessa app</h3>
     <p>
-      Toccando l'icona accanto al menu ⋮ di una coppia, l'orientamento dello schermo di quella coppia passa alla modalità successiva.
+      Puoi creare anche una coppia con la stessa app sopra e sotto. Ad esempio, puoi aprire due finestre di Chrome per confrontare pagine diverse oppure affiancare due note di Google Keep (dalla versione 3.1.20, su Android 12L o successivi).
     </p>
-    <ul style="padding-left:20px;margin-bottom:18px;">
-      <li><strong>Disattivato</strong> — l'impostazione predefinita; l'icona appare sbiadita</li>
-      <li><strong>Rotazione automatica</strong> — segue il modo in cui tieni il dispositivo</li>
-      <li><strong>Blocco verticale</strong></li>
-      <li><strong>Blocco orizzontale</strong></li>
-    </ul>
     <p>
-      Ecco dove ciascuna modalità torna utile:
+      Il funzionamento è stato verificato con Chrome, Google Keep, Documenti Google e Fogli Google. In alcune app la seconda finestra non si apre e se ne apre una sola a schermo intero. Inoltre, anche quando se ne aprono due, non possiamo garantire come l'app si comporti al suo interno.
     </p>
-    <ul style="padding-left:20px;margin-bottom:18px;">
-      <li><strong>YouTube + X bloccati in orizzontale</strong> — la divisione si apre già in orizzontale non appena tocchi</li>
-      <li><strong>Maps + musica bloccati in verticale</strong> — resta verticale anche se il supporto in auto si inclina</li>
-    </ul>
-    <!-- three-screens-link -->
-    <p style="margin-top: 24px; padding: 14px 18px; background: #EFF6FF; border-radius: 8px;">
-      ▶ <a href="three-screens/" style="font-weight: 600;">Come usare tre app contemporaneamente su Android</a>
-    </p>
+    <figure>
+      <img src="../assets/same-app/chrome-x2.webp" alt="Due finestre di Chrome una sopra l'altra, con una pagina su Kyoto in alto e una su Osaka in basso" style="max-width:560px; box-shadow:none;">
+      <figcaption>Aprendo la coppia compaiono due finestre di Chrome, una sopra l'altra. Un esempio: Kyoto in alto e Osaka in basso, per confrontarle.</figcaption>
+    </figure>
   </section>
 
   <section id="sideedge">

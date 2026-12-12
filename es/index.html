@@ -167,6 +167,7 @@
     <ol>
       <li><a href="#background">Contexto: por qué importa el "App Pair" en Android</a></li>
       <li><a href="#what-is">Qué hace realmente Split Screen Launcher</a></li>
+      <li><a href="#guides">Formas prácticas de usarla</a></li>
       <li><a href="#sideedge">SideEdge — abre tus pares sin salir de la app que usas</a></li>
       <li><a href="#app-pair-alternative">Una alternativa al App Pair de Samsung para Pixel</a></li>
       <li><a href="#android15">El problema de Android 15/16 y por qué cayó la competencia</a></li>
@@ -222,6 +223,44 @@
       <li><strong>Gmail + Slack</strong> — gestión del día a día laboral</li>
       <li><strong>Calculadora + Chrome</strong> — comparar precios entre pestañas</li>
     </ul>
+    <h3>Copia de seguridad y exportación</h3>
+    <p>Un detalle fácil de pasar por alto y que conviene destacar: los datos de los pares se pueden exportar a un archivo de copia de seguridad. Parece trivial, pero varias apps competidoras guardan sus pares en almacenamiento privado sin forma de exportarlos, lo que obliga a reconstruirlos a mano al cambiar de móvil. Hicimos que la copia de seguridad/restauración fuera una función de primera categoría justamente para que, al pasar de un Pixel a otro, todos los pares se restauren en segundos.</p>
+    <h3>Una pantalla de inicio limpia</h3>
+    <p>Otra decisión de diseño que conviene dejar clara: por defecto, <strong>los pares viven dentro de la app: no se crean iconos en la pantalla de inicio</strong>. La razón es en parte por sencillez (la pantalla de inicio no se llena de iconos de pares) y en parte arquitectónica: la app no queda atada a lanzadores concretos (Pixel, Nova, etc.). Como comentamos en la sección 3, los lanzadores que dependen de accesos directos son precisamente los que tienden a romperse en los saltos a Android 15 y 16; mantener todo dentro de la app hace que la migración de un teléfono a otro sea más fluida.</p>
+    <p>Una acción opcional para fijar pares en la pantalla de inicio permite a los usuarios Pro abrir un par con un solo toque directamente desde el escritorio. Queríamos mantener intacta la postura original de "pantalla de inicio simple" sin dejar de responder a la necesidad de "quiero lanzar la pantalla dividida desde un icono del escritorio". El icono que aparece en el escritorio apila los dos iconos de las apps en vertical, de modo que el par se distingue visualmente de los iconos normales del lanzador.</p>
+    <h3>Rotación de pantalla por par</h3>
+    <p>
+      Tocar el icono junto al menú ⋮ de un par va pasando por las orientaciones de pantalla de ese par.
+    </p>
+    <ul style="padding-left:20px;margin-bottom:18px;">
+      <li><strong>Desactivado</strong> — el valor predeterminado; el icono aparece atenuado</li>
+      <li><strong>Rotación automática</strong> — sigue la orientación en la que sostienes el dispositivo</li>
+      <li><strong>Bloqueo vertical</strong></li>
+      <li><strong>Bloqueo horizontal</strong></li>
+    </ul>
+    <p>
+      En qué casos tiene sentido cada una:
+    </p>
+    <ul style="padding-left:20px;margin-bottom:18px;">
+      <li><strong>YouTube + X en bloqueo horizontal</strong> — la pantalla dividida se abre en horizontal desde el primer toque</li>
+      <li><strong>Maps + música en bloqueo vertical</strong> — se mantiene en vertical aunque el soporte del coche se incline</li>
+    </ul>
+  </section>
+
+  <!-- guides-cards -->
+  <section id="guides">
+    <h2>Formas prácticas de usarla</h2>
+    <p>Combinada con otras apps y funciones de Android, la pantalla dividida da mucho más juego.</p>
+    <h3>Tres pantallas mientras ves YouTube</h3>
+    <a href="three-screens/" style="display:flex; gap:18px; align-items:center; padding:16px; border:1px solid #cbd5e1; border-radius:12px; background:#fff; text-decoration:none; color:inherit; box-shadow:0 2px 8px rgba(15,23,42,0.06);">
+      <img src="../assets/three-screens/hero.webp" alt="Teléfono Android que muestra tres pantallas: una ventana pequeña de YouTube y dos apps en pantalla dividida, una arriba y otra abajo" style="width:88px; height:auto; border-radius:8px; flex-shrink:0; margin:0; box-shadow:0 2px 6px rgba(0,0,0,0.12);">
+      <span>
+        <span style="display:block; font-size:19px; font-weight:700; color:var(--text); margin-bottom:6px;">Cómo usar tres apps a la vez en Android</span>
+        <span style="display:block; font-size:15px; color:#475569; line-height:1.6;">Cómo reproducir YouTube en una ventana pequeña y, a la vez, colocar dos apps una encima de la otra.</span>
+        <span style="display:inline-block; margin-top:8px; font-size:14px; font-weight:600; color:#3A7AFE;">Leer →</span>
+      </span>
+    </a>
+    <h3>Usarla en el coche</h3>
     <p>Un caso de uso que no anticipamos: el coche. Un usuario nos contó que usa Split Screen Launcher en la caja de IA con Android de su vehículo, emparejando <strong>Maps + Spotify</strong> para la navegación con música — y cambiando a <strong>Maps + Netflix</strong> para quien va en el asiento del copiloto. Como abrir un par es un solo toque, encaja en un sistema de infoentretenimiento mucho mejor que tener que mantener pulsado el menú de recientes.</p>
     <div class="callout">
       <strong>Si la usas en un estéreo de coche:</strong> En Android 12 y versiones anteriores, la pantalla dividida usa el Servicio de Accesibilidad. En algunos estéreos de coche, la accesibilidad se desactiva cada vez que se apagan por completo, así que puede que tengas que volver a activarla cada vez. En Android 12L o posterior, la pantalla dividida funciona sin el Servicio de Accesibilidad. Aprovecha la prueba gratuita para comprobar que sigue funcionando después de que el estéreo haya pasado la noche apagado.
@@ -257,32 +296,17 @@
         <figcaption>Eliges el par guardado que quieras activar.</figcaption>
       </figure>
     </div>
-    <h3>Copia de seguridad y exportación</h3>
-    <p>Un detalle fácil de pasar por alto y que conviene destacar: los datos de los pares se pueden exportar a un archivo de copia de seguridad. Parece trivial, pero varias apps competidoras guardan sus pares en almacenamiento privado sin forma de exportarlos, lo que obliga a reconstruirlos a mano al cambiar de móvil. Hicimos que la copia de seguridad/restauración fuera una función de primera categoría justamente para que, al pasar de un Pixel a otro, todos los pares se restauren en segundos.</p>
-    <h3>Una pantalla de inicio limpia</h3>
-    <p>Otra decisión de diseño que conviene dejar clara: por defecto, <strong>los pares viven dentro de la app: no se crean iconos en la pantalla de inicio</strong>. La razón es en parte por sencillez (la pantalla de inicio no se llena de iconos de pares) y en parte arquitectónica: la app no queda atada a lanzadores concretos (Pixel, Nova, etc.). Como comentamos en la sección 3, los lanzadores que dependen de accesos directos son precisamente los que tienden a romperse en los saltos a Android 15 y 16; mantener todo dentro de la app hace que la migración de un teléfono a otro sea más fluida.</p>
-    <p>Una acción opcional para fijar pares en la pantalla de inicio permite a los usuarios Pro abrir un par con un solo toque directamente desde el escritorio. Queríamos mantener intacta la postura original de "pantalla de inicio simple" sin dejar de responder a la necesidad de "quiero lanzar la pantalla dividida desde un icono del escritorio". El icono que aparece en el escritorio apila los dos iconos de las apps en vertical, de modo que el par se distingue visualmente de los iconos normales del lanzador.</p>
-    <h3>Rotación de pantalla por par</h3>
+    <h3>Dos ventanas de la misma app</h3>
     <p>
-      Tocar el icono junto al menú ⋮ de un par va pasando por las orientaciones de pantalla de ese par.
+      También puedes crear un par con la misma app arriba y abajo. Por ejemplo, abrir dos ventanas de Chrome para comparar páginas distintas, o poner dos notas de Google Keep una junto a otra (a partir de la versión 3.1.20, en Android 12L o posterior).
     </p>
-    <ul style="padding-left:20px;margin-bottom:18px;">
-      <li><strong>Desactivado</strong> — el valor predeterminado; el icono aparece atenuado</li>
-      <li><strong>Rotación automática</strong> — sigue la orientación en la que sostienes el dispositivo</li>
-      <li><strong>Bloqueo vertical</strong></li>
-      <li><strong>Bloqueo horizontal</strong></li>
-    </ul>
     <p>
-      En qué casos tiene sentido cada una:
+      Lo hemos comprobado con Chrome, Google Keep, Documentos de Google y Hojas de cálculo de Google. En algunas apps no se abre la segunda ventana y solo se abre una a pantalla completa. Además, aunque se abran las dos, no podemos garantizar cómo se comporte la app dentro de cada ventana.
     </p>
-    <ul style="padding-left:20px;margin-bottom:18px;">
-      <li><strong>YouTube + X en bloqueo horizontal</strong> — la pantalla dividida se abre en horizontal desde el primer toque</li>
-      <li><strong>Maps + música en bloqueo vertical</strong> — se mantiene en vertical aunque el soporte del coche se incline</li>
-    </ul>
-    <!-- three-screens-link -->
-    <p style="margin-top: 24px; padding: 14px 18px; background: #EFF6FF; border-radius: 8px;">
-      ▶ <a href="three-screens/" style="font-weight: 600;">Cómo usar tres apps a la vez en Android</a>
-    </p>
+    <figure>
+      <img src="../assets/same-app/chrome-x2.webp" alt="Pantalla con dos ventanas de Chrome, una arriba y otra abajo, con una página de Kioto arriba y una de Osaka abajo" style="max-width:560px; box-shadow:none;">
+      <figcaption>Al abrir el par, aparecen dos ventanas de Chrome, una arriba y otra abajo. Ejemplo: Kioto arriba y Osaka abajo para compararlas.</figcaption>
+    </figure>
   </section>
 
   <section id="sideedge">

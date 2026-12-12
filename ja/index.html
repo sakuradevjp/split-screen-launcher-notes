@@ -444,6 +444,7 @@
     <ol>
       <li><a href="#background">背景：なぜ Android で「アプリペア」が重要なのか</a></li>
       <li><a href="#what-is">Split Screen Launcher で実際にできること</a></li>
+      <li><a href="#guides">便利な使い方</a></li>
       <li><a href="#sideedge">SideEdge — 使っているアプリからそのままペアを起動</a></li>
       <li><a href="#app-pair-alternative">Pixel 向けの Samsung アプリペア代替</a></li>
       <li><a href="#android15">Android 15 / 16 問題 — なぜ多くの競合が壊れたのか</a></li>
@@ -513,6 +514,50 @@
       <li><strong>Gmail + Slack</strong> — 仕事の仕分け</li>
       <li><strong>電卓 + Chrome</strong> — 複数タブの価格比較</li>
     </ul>
+    <h3>バックアップ・エクスポート</h3>
+    <p>
+      見落としやすいので明記しておきたいことが 1 つあります。ペアデータはバックアップファイルとしてエクスポート可能です。地味に聞こえますが、このカテゴリの競合の多くはペアをアプリ専用ストレージに保存するだけでエクスポートする手段がなく、機種変更するとペアを手作業で作り直す羽目になります。Pixel から Pixel への乗り換えで数秒で全セットを復元できるよう、バックアップ / 復元は初期段階から主要機能として組み込みました。
+    </p>
+    <h3>ホーム画面をクリーンに</h3>
+    <p>
+      それから、もう１つ最初に触れておきたい設計判断があります：<strong>デフォルトではペアはアプリ内で完結し、ホーム画面にアイコンは作られません</strong>。理由は半分はシンプルに（ホーム画面がペアのアイコンで散らからない）、半分は構造的なものです — アプリが特定のランチャー（Pixel Launcher、Nova など）に縛られない設計にしてあります。セクション 3 で触れるように、ショートカットに依存するランチャーこそが、Android 15 や 16 の移行で壊れやすい種類のアプリだからです。アプリ内完結にしておくことで、アプリの移行が容易になります。
+    </p>
+    <p>
+      ホーム画面にピン留めするオプション機能を使えば、Pro ユーザーはホーム画面から直接ワンタップでペアを起動できます。ホーム画面をシンプルに保つという元の姿勢を保ちながら、ホームアイコンから分割アプリを起動したいというニーズに応えようと考えました。ホームに表示されるアイコンは、2 つのアプリアイコンを上下に連ねたデザインで、通常のランチャーアイコンと視覚的に区別できるようにしてあります。
+    </p>
+    <h3>ペアごとの画面の向き</h3>
+    <p>
+      ペアの ⋮ メニュー横にあるアイコンをタップするたびに、そのペアの画面の向きが切り替わります。
+    </p>
+    <ul style="padding-left: 20px; margin-bottom: 18px;">
+      <li><strong>オフ</strong> — 初期値。アイコンは薄く表示されます</li>
+      <li><strong>自動回転</strong> — 傾けた向きに合わせて回ります</li>
+      <li><strong>縦向き固定</strong></li>
+      <li><strong>横向き固定</strong></li>
+    </ul>
+    <p>
+      使い分けの例：
+    </p>
+    <ul style="padding-left: 20px; margin-bottom: 18px;">
+      <li><strong>YouTube + X を横向き固定</strong> — タップした瞬間から、横向きの分割で開きます</li>
+      <li><strong>マップ + 音楽を縦向き固定</strong> — 車載ホルダーで傾いても縦のまま</li>
+    </ul>
+  </section>
+
+  <!-- guides-cards -->
+  <section id="guides">
+    <h2>便利な使い方</h2>
+    <p>ほかのアプリや Android の機能と組み合わせると、分割画面の使い道が広がります。</p>
+    <h3>YouTube を見ながら 3 画面に</h3>
+    <a href="three-screens/" style="display:flex; gap:18px; align-items:center; padding:16px; border:1px solid #cbd5e1; border-radius:12px; background:#fff; text-decoration:none; color:inherit; box-shadow:0 2px 8px rgba(15,23,42,0.06);">
+      <img src="../assets/three-screens/hero.webp" alt="YouTube の小窓と上下 2 分割で 3 画面を表示した Android スマホ" style="width:88px; height:auto; border-radius:8px; flex-shrink:0; margin:0; box-shadow:0 2px 6px rgba(0,0,0,0.12);">
+      <span>
+        <span style="display:block; font-size:19px; font-weight:700; color:var(--text); margin-bottom:6px;">Androidで3画面表示する方法</span>
+        <span style="display:block; font-size:15px; color:#475569; line-height:1.6;">YouTube を小窓で再生しながら、2 つのアプリを上下に並べる手順。</span>
+        <span style="display:inline-block; margin-top:8px; font-size:14px; font-weight:600; color:#3A7AFE;">読む →</span>
+      </span>
+    </a>
+    <h3>車で使う</h3>
     <p>
       想定していなかった使い方が 1 つあります：車内です。あるユーザーは、車載の Android AI ボックスで Split Screen Launcher を動かし、ナビと音楽用に <strong>Maps + Spotify</strong> を、助手席の人のために <strong>Maps + Netflix</strong> をペアにして切り替えていると教えてくれました。ペアの起動はワンタップなので、履歴メニューから探して長押しするよりも、車のヘッドユニットにはるかに向いているというわけです。
     </p>
@@ -560,38 +605,17 @@
         <figcaption>起動したい保存済みのペアを選びます。</figcaption>
       </figure>
     </div>
-    <h3>バックアップ・エクスポート</h3>
+    <h3>同じアプリを 2 つ並べる</h3>
     <p>
-      見落としやすいので明記しておきたいことが 1 つあります。ペアデータはバックアップファイルとしてエクスポート可能です。地味に聞こえますが、このカテゴリの競合の多くはペアをアプリ専用ストレージに保存するだけでエクスポートする手段がなく、機種変更するとペアを手作業で作り直す羽目になります。Pixel から Pixel への乗り換えで数秒で全セットを復元できるよう、バックアップ / 復元は初期段階から主要機能として組み込みました。
-    </p>
-    <h3>ホーム画面をクリーンに</h3>
-    <p>
-      それから、もう１つ最初に触れておきたい設計判断があります：<strong>デフォルトではペアはアプリ内で完結し、ホーム画面にアイコンは作られません</strong>。理由は半分はシンプルに（ホーム画面がペアのアイコンで散らからない）、半分は構造的なものです — アプリが特定のランチャー（Pixel Launcher、Nova など）に縛られない設計にしてあります。セクション 3 で触れるように、ショートカットに依存するランチャーこそが、Android 15 や 16 の移行で壊れやすい種類のアプリだからです。アプリ内完結にしておくことで、アプリの移行が容易になります。
+      上と下に同じアプリを選んだペアも作れます。Chrome を 2 つ開いて別々のページを見比べたり、Google Keep のメモを 2 枚並べたりできます（バージョン 3.1.20 以降、Android 12L 以降）。
     </p>
     <p>
-      ホーム画面にピン留めするオプション機能を使えば、Pro ユーザーはホーム画面から直接ワンタップでペアを起動できます。ホーム画面をシンプルに保つという元の姿勢を保ちながら、ホームアイコンから分割アプリを起動したいというニーズに応えようと考えました。ホームに表示されるアイコンは、2 つのアプリアイコンを上下に連ねたデザインで、通常のランチャーアイコンと視覚的に区別できるようにしてあります。
+      動作は、Chrome・Google Keep・Google ドキュメント・Google スプレッドシートで確かめています。アプリによっては 2 つ目が開かず、全画面で 1 つだけ開くことがあります。また、2 つ開いた場合も、そのアプリの中での動作までは保証できません。
     </p>
-    <h3>ペアごとの画面の向き</h3>
-    <p>
-      ペアの ⋮ メニュー横にあるアイコンをタップするたびに、そのペアの画面の向きが切り替わります。
-    </p>
-    <ul style="padding-left: 20px; margin-bottom: 18px;">
-      <li><strong>オフ</strong> — 初期値。アイコンは薄く表示されます</li>
-      <li><strong>自動回転</strong> — 傾けた向きに合わせて回ります</li>
-      <li><strong>縦向き固定</strong></li>
-      <li><strong>横向き固定</strong></li>
-    </ul>
-    <p>
-      使い分けの例：
-    </p>
-    <ul style="padding-left: 20px; margin-bottom: 18px;">
-      <li><strong>YouTube + X を横向き固定</strong> — タップした瞬間から、横向きの分割で開きます</li>
-      <li><strong>マップ + 音楽を縦向き固定</strong> — 車載ホルダーで傾いても縦のまま</li>
-    </ul>
-    <!-- three-screens-link -->
-    <p style="margin-top: 24px; padding: 14px 18px; background: #EFF6FF; border-radius: 8px;">
-      ▶ <a href="three-screens/" style="font-weight: 600;">Androidで3画面表示する方法</a>
-    </p>
+    <figure>
+      <img src="../assets/same-app/chrome-x2.webp" alt="Chrome を上下に 2 つ開いた画面と、上で京都、下で大阪のページを開いた画面" style="max-width:560px; box-shadow:none;">
+      <figcaption>ペアを開くと Chrome が上下に 2 つ。上で京都、下で大阪をそれぞれ開いて見比べた例。</figcaption>
+    </figure>
   </section>
 
   <section id="sideedge">

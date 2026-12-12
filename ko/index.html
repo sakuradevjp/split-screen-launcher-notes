@@ -220,6 +220,7 @@
     <ol>
       <li><a href="#background">배경: Android에서 "앱 페어"가 왜 중요한가</a></li>
       <li><a href="#what-is">Split Screen Launcher가 실제로 하는 일</a></li>
+      <li><a href="#guides">유용한 사용법</a></li>
       <li><a href="#sideedge">SideEdge — 사용 중인 앱을 벗어나지 않고 페어 실행</a></li>
       <li><a href="#app-pair-alternative">Pixel을 위한 삼성 앱 페어 대체재</a></li>
       <li><a href="#android15">Android 15/16 문제 — 그리고 왜 대부분의 경쟁 앱이 멈췄는가</a></li>
@@ -289,6 +290,50 @@
       <li><strong>Gmail + Slack</strong> — 업무 메시지 분류</li>
       <li><strong>계산기 + Chrome</strong> — 여러 탭의 가격 비교</li>
     </ul>
+    <h3>백업 및 내보내기</h3>
+    <p>
+      놓치기 쉬워서 한 가지 짚어두자면, 페어 데이터는 백업 파일로 내보낼 수 있습니다. 사소해 보이지만 이 카테고리의 경쟁 앱 상당수는 페어를 앱 전용 저장소에만 넣어두고 내보내기 경로를 제공하지 않습니다. 기기를 바꾸면 모든 페어를 손으로 다시 만들어야 한다는 뜻입니다. 우리는 Pixel에서 Pixel로 갈아탈 때 몇 초 만에 전체 세트가 복원되도록 백업/복원을 핵심 기능으로 구현했습니다.
+    </p>
+    <h3>깔끔한 홈 화면</h3>
+    <p>
+      미리 언급해 둘 설계 결정이 하나 더 있습니다: 기본적으로 <strong>페어는 앱 안에 존재하며, 홈 화면에는 아이콘이 만들어지지 않습니다</strong>. 이유는 절반은 단순함을 위해서이고(홈 화면이 페어 아이콘으로 어수선해지지 않습니다), 절반은 구조적인 이유 때문입니다 — 앱이 특정 런처(Pixel, Nova 등)에 묶이지 않습니다. 섹션 3에서 언급하듯, 바로가기에 의존하는 런처야말로 Android 15와 16 전환에서 오작동하기 쉬운 유형입니다. 앱 내부에 머무르는 방식이 기기 간 이전을 더 매끄럽게 만듭니다.
+    </p>
+    <p>
+      선택형 홈 화면 고정 동작을 켜면 Pro 사용자는 홈 화면에서 바로 한 번 탭으로 페어를 실행할 수 있습니다. 원래의 "홈 화면을 단순하게 유지한다"는 자세를 그대로 유지하면서, "홈 아이콘에서 분할 화면을 바로 실행하고 싶다"는 요구에도 응답하고자 했습니다. 홈에 표시되는 아이콘은 두 앱 아이콘을 위아래로 쌓은 형태라, 일반 런처 아이콘과 시각적으로 구분됩니다.
+    </p>
+    <h3>페어별 화면 방향</h3>
+    <p>
+      페어의 ⋮ 메뉴 옆 아이콘을 탭할 때마다 그 페어의 화면 방향이 바뀝니다.
+    </p>
+    <ul style="padding-left: 20px; margin-bottom: 18px;">
+      <li><strong>오프</strong> — 기본값. 아이콘이 흐리게 표시됩니다</li>
+      <li><strong>자동 회전</strong> — 기기를 기울이는 방향을 따라갑니다</li>
+      <li><strong>세로 고정</strong></li>
+      <li><strong>가로 고정</strong></li>
+    </ul>
+    <p>
+      쓰임새의 예:
+    </p>
+    <ul style="padding-left: 20px; margin-bottom: 18px;">
+      <li><strong>YouTube + X를 가로 고정</strong> — 탭한 순간부터 가로 방향으로 분할이 열립니다</li>
+      <li><strong>Maps + 음악을 세로 고정</strong> — 차량 거치대가 기울어져도 세로를 유지합니다</li>
+    </ul>
+  </section>
+
+  <!-- guides-cards -->
+  <section id="guides">
+    <h2>유용한 사용법</h2>
+    <p>다른 앱이나 Android 기능과 함께 쓰면 화면 분할의 활용 범위가 넓어집니다.</p>
+    <h3>YouTube를 보면서 3개 화면으로</h3>
+    <a href="three-screens/" style="display:flex; gap:18px; align-items:center; padding:16px; border:1px solid #cbd5e1; border-radius:12px; background:#fff; text-decoration:none; color:inherit; box-shadow:0 2px 8px rgba(15,23,42,0.06);">
+      <img src="../assets/three-screens/hero.webp" alt="YouTube 작은 창과 위아래 2분할로 3개 화면을 표시한 Android 스마트폰" style="width:88px; height:auto; border-radius:8px; flex-shrink:0; margin:0; box-shadow:0 2px 6px rgba(0,0,0,0.12);">
+      <span>
+        <span style="display:block; font-size:19px; font-weight:700; color:var(--text); margin-bottom:6px;">안드로이드에서 앱 3개를 동시에 사용하는 방법</span>
+        <span style="display:block; font-size:15px; color:#475569; line-height:1.6;">YouTube를 작은 창으로 재생하면서 앱 두 개를 위아래로 나란히 놓는 방법입니다.</span>
+        <span style="display:inline-block; margin-top:8px; font-size:14px; font-weight:600; color:#3A7AFE;">읽어보기 →</span>
+      </span>
+    </a>
+    <h3>차에서 사용하기</h3>
     <p>
       미처 예상하지 못한 사용 사례가 하나 있습니다: 자동차입니다. 한 사용자는 차량에 설치된 Android AI 박스에서 Split Screen Launcher를 돌리면서, 길안내와 음악을 위해 <strong>Maps + Spotify</strong>를 페어로 쓰다가 조수석에 앉은 사람을 위해 <strong>Maps + Netflix</strong>로 바꾼다고 알려줬습니다. 페어 실행이 한 번 탭으로 끝나기 때문에, 최근 앱 메뉴를 길게 눌러 조작하는 것보다 차량 헤드유닛에 훨씬 잘 맞습니다.
     </p>
@@ -336,38 +381,17 @@
         <figcaption>실행할 저장된 페어를 선택합니다.</figcaption>
       </figure>
     </div>
-    <h3>백업 및 내보내기</h3>
+    <h3>같은 앱을 두 개 나란히 열기</h3>
     <p>
-      놓치기 쉬워서 한 가지 짚어두자면, 페어 데이터는 백업 파일로 내보낼 수 있습니다. 사소해 보이지만 이 카테고리의 경쟁 앱 상당수는 페어를 앱 전용 저장소에만 넣어두고 내보내기 경로를 제공하지 않습니다. 기기를 바꾸면 모든 페어를 손으로 다시 만들어야 한다는 뜻입니다. 우리는 Pixel에서 Pixel로 갈아탈 때 몇 초 만에 전체 세트가 복원되도록 백업/복원을 핵심 기능으로 구현했습니다.
-    </p>
-    <h3>깔끔한 홈 화면</h3>
-    <p>
-      미리 언급해 둘 설계 결정이 하나 더 있습니다: 기본적으로 <strong>페어는 앱 안에 존재하며, 홈 화면에는 아이콘이 만들어지지 않습니다</strong>. 이유는 절반은 단순함을 위해서이고(홈 화면이 페어 아이콘으로 어수선해지지 않습니다), 절반은 구조적인 이유 때문입니다 — 앱이 특정 런처(Pixel, Nova 등)에 묶이지 않습니다. 섹션 3에서 언급하듯, 바로가기에 의존하는 런처야말로 Android 15와 16 전환에서 오작동하기 쉬운 유형입니다. 앱 내부에 머무르는 방식이 기기 간 이전을 더 매끄럽게 만듭니다.
+      위와 아래에 같은 앱을 고른 페어도 만들 수 있습니다. Chrome을 두 개 열어 서로 다른 페이지를 비교하거나, Google Keep 메모를 두 장 나란히 놓고 볼 수 있습니다(버전 3.1.20 이상, Android 12L 이상).
     </p>
     <p>
-      선택형 홈 화면 고정 동작을 켜면 Pro 사용자는 홈 화면에서 바로 한 번 탭으로 페어를 실행할 수 있습니다. 원래의 "홈 화면을 단순하게 유지한다"는 자세를 그대로 유지하면서, "홈 아이콘에서 분할 화면을 바로 실행하고 싶다"는 요구에도 응답하고자 했습니다. 홈에 표시되는 아이콘은 두 앱 아이콘을 위아래로 쌓은 형태라, 일반 런처 아이콘과 시각적으로 구분됩니다.
+      동작은 Chrome, Google Keep, Google 문서, Google 스프레드시트에서 확인했습니다. 앱에 따라서는 두 번째 창이 열리지 않고 전체 화면으로 하나만 열리는 경우가 있습니다. 또한 두 개가 열리더라도 해당 앱 안에서의 동작까지는 보장할 수 없습니다.
     </p>
-    <h3>페어별 화면 방향</h3>
-    <p>
-      페어의 ⋮ 메뉴 옆 아이콘을 탭할 때마다 그 페어의 화면 방향이 바뀝니다.
-    </p>
-    <ul style="padding-left: 20px; margin-bottom: 18px;">
-      <li><strong>오프</strong> — 기본값. 아이콘이 흐리게 표시됩니다</li>
-      <li><strong>자동 회전</strong> — 기기를 기울이는 방향을 따라갑니다</li>
-      <li><strong>세로 고정</strong></li>
-      <li><strong>가로 고정</strong></li>
-    </ul>
-    <p>
-      쓰임새의 예:
-    </p>
-    <ul style="padding-left: 20px; margin-bottom: 18px;">
-      <li><strong>YouTube + X를 가로 고정</strong> — 탭한 순간부터 가로 방향으로 분할이 열립니다</li>
-      <li><strong>Maps + 음악을 세로 고정</strong> — 차량 거치대가 기울어져도 세로를 유지합니다</li>
-    </ul>
-    <!-- three-screens-link -->
-    <p style="margin-top: 24px; padding: 14px 18px; background: #EFF6FF; border-radius: 8px;">
-      ▶ <a href="three-screens/" style="font-weight: 600;">안드로이드에서 앱 3개를 동시에 사용하는 방법</a>
-    </p>
+    <figure>
+      <img src="../assets/same-app/chrome-x2.webp" alt="Chrome을 위아래로 두 개 연 화면. 위에는 교토, 아래에는 오사카 페이지가 열려 있음" style="max-width:560px; box-shadow:none;">
+      <figcaption>페어를 열면 Chrome이 위아래로 두 개 열립니다. 위에서 교토, 아래에서 오사카를 각각 열어 비교한 예입니다.</figcaption>
+    </figure>
   </section>
 
   <section id="sideedge">

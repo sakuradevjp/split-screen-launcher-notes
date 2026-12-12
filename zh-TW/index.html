@@ -167,6 +167,7 @@
     <ol>
       <li><a href="#background">背景：為什麼 Android 上的「應用程式配對」很重要</a></li>
       <li><a href="#what-is">Split Screen Launcher 實際能做什麼</a></li>
+      <li><a href="#guides">實用的使用方式</a></li>
       <li><a href="#sideedge">SideEdge — 無需離開目前應用程式即可啟動配對</a></li>
       <li><a href="#app-pair-alternative">給 Pixel 的三星應用程式配對替代方案</a></li>
       <li><a href="#android15">Android 15/16 難題 — 為何大多數競品失效</a></li>
@@ -218,6 +219,44 @@
       <li><strong>Gmail + Slack</strong> — 工作訊息分流</li>
       <li><strong>計算機 + Chrome</strong> — 多分頁比價</li>
     </ul>
+    <h3>備份與匯出</h3>
+    <p>有個細節容易被漏看，值得特別提：配對資料可以匯出成備份檔。聽起來不起眼，但同類競品常常把配對存在應用私有目錄裡，完全沒有匯出管道——換手機就得手動重建整份配對。我們從一開始就把備份/還原做成一級功能，正是為了讓 Pixel 換 Pixel 時幾秒就能恢復所有配對。</p>
+    <h3>保持主畫面整潔</h3>
+    <p>另一個值得先講清楚的設計取捨：預設情況下，<strong>配對都存在於應用內部 — 不會建立主畫面圖示</strong>。原因一半是為了保持簡潔（主畫面不會被配對圖示塞爆），一半是基於架構考量 — 應用不會被特定啟動器（Pixel、Nova 等）綁架。如同第 3 節所述，依賴捷徑的啟動器正是 Android 15 與 16 切換時最容易壞掉的那一類；把操作留在應用內，可以讓換機遷移更順暢。</p>
+    <p>有一個可選的「釘選到主畫面」功能，讓 Pro 使用者可以直接從主畫面一鍵啟動配對。我們想保留原本「主畫面保持簡潔」的姿態，同時也回應「想直接從主畫面圖示啟動分割畫面」的需求。主畫面顯示的圖示會把兩款應用圖示上下堆疊，讓配對在視覺上和一般啟動器圖示有所區別。</p>
+    <h3>每組配對的畫面方向</h3>
+    <p>
+      點一下配對 ⋮ 選單旁的圖示，就能依序切換該配對的畫面方向。
+    </p>
+    <ul style="padding-left:20px;margin-bottom:18px;">
+      <li><strong>關閉</strong> — 預設值，圖示會變淡</li>
+      <li><strong>自動旋轉</strong> — 依你拿裝置的方向轉動</li>
+      <li><strong>直向鎖定</strong></li>
+      <li><strong>橫向鎖定</strong></li>
+    </ul>
+    <p>
+      使用情境：
+    </p>
+    <ul style="padding-left:20px;margin-bottom:18px;">
+      <li><strong>YouTube + X 鎖定橫向</strong> — 點一下就以橫向分割開啟</li>
+      <li><strong>Maps + 音樂鎖定直向</strong> — 車架傾斜也維持直向</li>
+    </ul>
+  </section>
+
+  <!-- guides-cards -->
+  <section id="guides">
+    <h2>實用的使用方式</h2>
+    <p>搭配其他應用程式或 Android 的功能，分割畫面的用途會更廣。</p>
+    <h3>邊看 YouTube 邊用三個畫面</h3>
+    <a href="three-screens/" style="display:flex; gap:18px; align-items:center; padding:16px; border:1px solid #cbd5e1; border-radius:12px; background:#fff; text-decoration:none; color:inherit; box-shadow:0 2px 8px rgba(15,23,42,0.06);">
+      <img src="../assets/three-screens/hero.webp" alt="Android 手機同時顯示 YouTube 小視窗與上下分割的兩個應用程式，共三個畫面" style="width:88px; height:auto; border-radius:8px; flex-shrink:0; margin:0; box-shadow:0 2px 6px rgba(0,0,0,0.12);">
+      <span>
+        <span style="display:block; font-size:19px; font-weight:700; color:var(--text); margin-bottom:6px;">如何在 Android 上同時使用三個 App</span>
+        <span style="display:block; font-size:15px; color:#475569; line-height:1.6;">以小視窗播放 YouTube，同時將兩個應用程式上下並排的步驟。</span>
+        <span style="display:inline-block; margin-top:8px; font-size:14px; font-weight:600; color:#3A7AFE;">閱讀 →</span>
+      </span>
+    </a>
+    <h3>在車上使用</h3>
     <p>有一個我們沒料到的使用情境：車上。一位使用者告訴我們，他在車內的 Android AI 車機上跑 Split Screen Launcher，把 <strong>地圖 + Spotify</strong> 配在一起做導航配音樂 — 並切換到 <strong>地圖 + Netflix</strong> 給副駕乘客看。因為啟動一組配對只需點一下，相較於在多工選單裡長按，它更適合車載主機。</p>
     <div class="callout">
       <strong>在車用音響主機上使用：</strong> 在 Android 12 以下，分割畫面需要使用無障礙服務。部分車用音響主機每次完全關機時，無障礙服務都會被關閉，因此你可能需要每次重新開啟。在 Android 12L 以上，分割畫面不需要無障礙服務。建議趁免費試用期間，確認主機放置一晚後是否仍能正常運作。
@@ -253,32 +292,17 @@
         <figcaption>選擇你想要啟動的已儲存配對。</figcaption>
       </figure>
     </div>
-    <h3>備份與匯出</h3>
-    <p>有個細節容易被漏看，值得特別提：配對資料可以匯出成備份檔。聽起來不起眼，但同類競品常常把配對存在應用私有目錄裡，完全沒有匯出管道——換手機就得手動重建整份配對。我們從一開始就把備份/還原做成一級功能，正是為了讓 Pixel 換 Pixel 時幾秒就能恢復所有配對。</p>
-    <h3>保持主畫面整潔</h3>
-    <p>另一個值得先講清楚的設計取捨：預設情況下，<strong>配對都存在於應用內部 — 不會建立主畫面圖示</strong>。原因一半是為了保持簡潔（主畫面不會被配對圖示塞爆），一半是基於架構考量 — 應用不會被特定啟動器（Pixel、Nova 等）綁架。如同第 3 節所述，依賴捷徑的啟動器正是 Android 15 與 16 切換時最容易壞掉的那一類；把操作留在應用內，可以讓換機遷移更順暢。</p>
-    <p>有一個可選的「釘選到主畫面」功能，讓 Pro 使用者可以直接從主畫面一鍵啟動配對。我們想保留原本「主畫面保持簡潔」的姿態，同時也回應「想直接從主畫面圖示啟動分割畫面」的需求。主畫面顯示的圖示會把兩款應用圖示上下堆疊，讓配對在視覺上和一般啟動器圖示有所區別。</p>
-    <h3>每組配對的畫面方向</h3>
+    <h3>並排開啟兩個相同的應用程式</h3>
     <p>
-      點一下配對 ⋮ 選單旁的圖示，就能依序切換該配對的畫面方向。
+      上下也可以選擇同一個應用程式來建立配對。例如開啟兩個 Chrome 來比較不同的網頁，或並排兩則 Google Keep 筆記(3.1.20 版以上、Android 12L 以上)。
     </p>
-    <ul style="padding-left:20px;margin-bottom:18px;">
-      <li><strong>關閉</strong> — 預設值，圖示會變淡</li>
-      <li><strong>自動旋轉</strong> — 依你拿裝置的方向轉動</li>
-      <li><strong>直向鎖定</strong></li>
-      <li><strong>橫向鎖定</strong></li>
-    </ul>
     <p>
-      使用情境：
+      我們已在 Chrome、Google Keep、Google 文件與 Google 試算表上確認過可以運作。不過依應用程式不同，第二個視窗可能不會開啟，只會以全螢幕開啟一個。此外，即使成功開啟兩個，也無法保證該應用程式內部的操作表現。
     </p>
-    <ul style="padding-left:20px;margin-bottom:18px;">
-      <li><strong>YouTube + X 鎖定橫向</strong> — 點一下就以橫向分割開啟</li>
-      <li><strong>Maps + 音樂鎖定直向</strong> — 車架傾斜也維持直向</li>
-    </ul>
-    <!-- three-screens-link -->
-    <p style="margin-top: 24px; padding: 14px 18px; background: #EFF6FF; border-radius: 8px;">
-      ▶ <a href="three-screens/" style="font-weight: 600;">如何在 Android 上同時使用三個 App</a>
-    </p>
+    <figure>
+      <img src="../assets/same-app/chrome-x2.webp" alt="Chrome 上下開啟兩個視窗的畫面，上方開啟京都的頁面，下方開啟大阪的頁面" style="max-width:560px; box-shadow:none;">
+      <figcaption>開啟配對後，Chrome 會上下並排兩個視窗。上方開啟京都、下方開啟大阪，方便比較的範例。</figcaption>
+    </figure>
   </section>
 
   <section id="sideedge">

@@ -167,6 +167,7 @@
     <ol>
       <li><a href="#background">Contexte : pourquoi l'« App Pair » compte sur Android</a></li>
       <li><a href="#what-is">Ce que fait vraiment Split Screen Launcher</a></li>
+      <li><a href="#guides">Astuces d'utilisation</a></li>
       <li><a href="#sideedge">SideEdge — lancez vos paires sans quitter l'appli en cours</a></li>
       <li><a href="#app-pair-alternative">Une alternative à l'App Pair de Samsung pour Pixel</a></li>
       <li><a href="#android15">Le problème Android 15/16 — et pourquoi la plupart des concurrents sont tombés</a></li>
@@ -218,6 +219,44 @@
       <li><strong>Gmail + Slack</strong> — tri du boulot</li>
       <li><strong>Calculatrice + Chrome</strong> — comparaison de prix entre onglets</li>
     </ul>
+    <h3>Sauvegarde et export</h3>
+    <p>Un détail qu'il serait facile de manquer et qui mérite d'être souligné : les données des paires s'exportent dans un fichier de sauvegarde. Ça paraît anodin, mais plusieurs concurrents de la catégorie rangent leurs paires dans un stockage privé sans chemin d'export — changer de téléphone, c'est refaire chaque paire à la main. Nous avons fait de la sauvegarde/restauration une fonctionnalité de premier ordre précisément pour qu'une migration Pixel vers Pixel restaure la totalité en quelques secondes.</p>
+    <h3>Un écran d'accueil propre</h3>
+    <p>Autre choix de conception qu'il vaut la peine d'annoncer d'emblée : par défaut, <strong>les paires vivent dans l'appli — aucune icône n'est créée sur l'écran d'accueil</strong>. La raison tient pour partie à la simplicité (l'écran d'accueil ne se remplit pas d'icônes de paires) et pour partie à l'architecture — l'appli n'est pas liée à un lanceur en particulier (Pixel, Nova, etc.). Comme indiqué en section 3, les lanceurs qui reposent sur des raccourcis sont précisément ceux qui ont tendance à casser au passage à Android 15 et 16 ; rester à l'intérieur de l'appli rend la migration d'un téléphone à l'autre plus fluide.</p>
+    <p>Une action facultative d'épinglage à l'écran d'accueil permet aux utilisateurs Pro de lancer une paire d'un seul tap directement depuis l'accueil. Nous voulions garder intacte la posture initiale « écran d'accueil simple » tout en répondant au besoin « je veux lancer l'écran partagé directement depuis une icône de l'accueil ». L'icône affichée sur l'accueil empile verticalement les deux icônes des applis, pour que la paire reste visuellement distincte des icônes de lanceur classiques.</p>
+    <h3>Orientation d'écran par paire</h3>
+    <p>
+      Un tap sur l'icône à côté du menu ⋮ d'une paire fait défiler l'orientation d'écran de cette paire.
+    </p>
+    <ul style="padding-left:20px;margin-bottom:18px;">
+      <li><strong>Désactivée</strong> — par défaut ; l'icône est estompée</li>
+      <li><strong>Rotation automatique</strong> — suit la façon dont vous tenez l'appareil</li>
+      <li><strong>Verrouillage portrait</strong></li>
+      <li><strong>Verrouillage paysage</strong></li>
+    </ul>
+    <p>
+      Où chacune trouve sa place :
+    </p>
+    <ul style="padding-left:20px;margin-bottom:18px;">
+      <li><strong>YouTube + X verrouillés en paysage</strong> — l'écran partagé s'ouvre en paysage dès que vous tapez</li>
+      <li><strong>Maps + musique verrouillés en portrait</strong> — reste en portrait même quand le support voiture s'incline</li>
+    </ul>
+  </section>
+
+  <!-- guides-cards -->
+  <section id="guides">
+    <h2>Astuces d'utilisation</h2>
+    <p>En l'associant à d'autres applis ou à des fonctions d'Android, vous élargissez les usages de l'écran partagé.</p>
+    <h3>Regarder YouTube avec 3 applis à l'écran</h3>
+    <a href="three-screens/" style="display:flex; gap:18px; align-items:center; padding:16px; border:1px solid #cbd5e1; border-radius:12px; background:#fff; text-decoration:none; color:inherit; box-shadow:0 2px 8px rgba(15,23,42,0.06);">
+      <img src="../assets/three-screens/hero.webp" alt="Smartphone Android affichant trois applis : une petite fenêtre YouTube et un écran partagé en deux, haut et bas" style="width:88px; height:auto; border-radius:8px; flex-shrink:0; margin:0; box-shadow:0 2px 6px rgba(0,0,0,0.12);">
+      <span>
+        <span style="display:block; font-size:19px; font-weight:700; color:var(--text); margin-bottom:6px;">Comment utiliser trois applications à la fois sur Android</span>
+        <span style="display:block; font-size:15px; color:#475569; line-height:1.6;">Comment lire YouTube dans une petite fenêtre tout en affichant deux applis l'une au-dessus de l'autre.</span>
+        <span style="display:inline-block; margin-top:8px; font-size:14px; font-weight:600; color:#3A7AFE;">Lire →</span>
+      </span>
+    </a>
+    <h3>Utiliser l'appli en voiture</h3>
     <p>Un cas d'usage que nous n'avions pas anticipé : la voiture. Un utilisateur nous a raconté qu'il fait tourner Split Screen Launcher sur le système d'infodivertissement Android de son véhicule, en associant <strong>Maps + Spotify</strong> pour la navigation avec de la musique — et en basculant sur <strong>Maps + Netflix</strong> pour la personne installée côté passager. Comme lancer une paire tient en un seul tap, ça convient bien mieux à un système embarqué que de naviguer par appui long dans le menu des récents.</p>
     <div class="callout">
       <strong>Utilisation sur un autoradio :</strong> Sur Android 12 et versions antérieures, l'écran partagé passe par le service d'accessibilité. Sur certains autoradios, le service d'accessibilité est désactivé à chaque extinction complète ; il peut donc arriver que vous deviez le réactiver à chaque fois. Sur Android 12L ou version ultérieure, l'écran partagé fonctionne sans le service d'accessibilité. Profitez de l'essai gratuit pour vérifier que tout fonctionne encore après que l'autoradio est resté éteint toute une nuit.
@@ -253,32 +292,17 @@
         <figcaption>Vous choisissez la paire sauvegardée que vous souhaitez lancer.</figcaption>
       </figure>
     </div>
-    <h3>Sauvegarde et export</h3>
-    <p>Un détail qu'il serait facile de manquer et qui mérite d'être souligné : les données des paires s'exportent dans un fichier de sauvegarde. Ça paraît anodin, mais plusieurs concurrents de la catégorie rangent leurs paires dans un stockage privé sans chemin d'export — changer de téléphone, c'est refaire chaque paire à la main. Nous avons fait de la sauvegarde/restauration une fonctionnalité de premier ordre précisément pour qu'une migration Pixel vers Pixel restaure la totalité en quelques secondes.</p>
-    <h3>Un écran d'accueil propre</h3>
-    <p>Autre choix de conception qu'il vaut la peine d'annoncer d'emblée : par défaut, <strong>les paires vivent dans l'appli — aucune icône n'est créée sur l'écran d'accueil</strong>. La raison tient pour partie à la simplicité (l'écran d'accueil ne se remplit pas d'icônes de paires) et pour partie à l'architecture — l'appli n'est pas liée à un lanceur en particulier (Pixel, Nova, etc.). Comme indiqué en section 3, les lanceurs qui reposent sur des raccourcis sont précisément ceux qui ont tendance à casser au passage à Android 15 et 16 ; rester à l'intérieur de l'appli rend la migration d'un téléphone à l'autre plus fluide.</p>
-    <p>Une action facultative d'épinglage à l'écran d'accueil permet aux utilisateurs Pro de lancer une paire d'un seul tap directement depuis l'accueil. Nous voulions garder intacte la posture initiale « écran d'accueil simple » tout en répondant au besoin « je veux lancer l'écran partagé directement depuis une icône de l'accueil ». L'icône affichée sur l'accueil empile verticalement les deux icônes des applis, pour que la paire reste visuellement distincte des icônes de lanceur classiques.</p>
-    <h3>Orientation d'écran par paire</h3>
+    <h3>Ouvrir deux fois la même appli</h3>
     <p>
-      Un tap sur l'icône à côté du menu ⋮ d'une paire fait défiler l'orientation d'écran de cette paire.
+      Vous pouvez aussi créer une paire avec la même appli en haut et en bas. Par exemple, ouvrir deux fois Chrome pour comparer deux pages, ou afficher deux notes Google Keep côte à côte (à partir de la version 3.1.20, sous Android 12L ou plus récent).
     </p>
-    <ul style="padding-left:20px;margin-bottom:18px;">
-      <li><strong>Désactivée</strong> — par défaut ; l'icône est estompée</li>
-      <li><strong>Rotation automatique</strong> — suit la façon dont vous tenez l'appareil</li>
-      <li><strong>Verrouillage portrait</strong></li>
-      <li><strong>Verrouillage paysage</strong></li>
-    </ul>
     <p>
-      Où chacune trouve sa place :
+      Nous avons vérifié le fonctionnement avec Chrome, Google Keep, Google Docs et Google Sheets. Selon l'appli, la seconde fenêtre peut ne pas s'ouvrir : une seule appli s'ouvre alors en plein écran. Et même quand les deux fenêtres s'ouvrent, nous ne pouvons pas garantir le comportement à l'intérieur de l'appli.
     </p>
-    <ul style="padding-left:20px;margin-bottom:18px;">
-      <li><strong>YouTube + X verrouillés en paysage</strong> — l'écran partagé s'ouvre en paysage dès que vous tapez</li>
-      <li><strong>Maps + musique verrouillés en portrait</strong> — reste en portrait même quand le support voiture s'incline</li>
-    </ul>
-    <!-- three-screens-link -->
-    <p style="margin-top: 24px; padding: 14px 18px; background: #EFF6FF; border-radius: 8px;">
-      ▶ <a href="three-screens/" style="font-weight: 600;">Comment utiliser trois applications à la fois sur Android</a>
-    </p>
+    <figure>
+      <img src="../assets/same-app/chrome-x2.webp" alt="Chrome ouvert deux fois, en haut et en bas de l'écran, avec une page sur Kyoto en haut et une page sur Osaka en bas" style="max-width:560px; box-shadow:none;">
+      <figcaption>Une fois la paire ouverte, Chrome apparaît deux fois, en haut et en bas. Exemple : Kyoto en haut, Osaka en bas, pour les comparer.</figcaption>
+    </figure>
   </section>
 
   <section id="sideedge">

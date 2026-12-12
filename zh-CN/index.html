@@ -167,6 +167,7 @@
     <ol>
       <li><a href="#background">背景：为什么 Android 上的"应用对"很重要</a></li>
       <li><a href="#what-is">Split Screen Launcher 究竟能做什么</a></li>
+      <li><a href="#guides">实用的使用技巧</a></li>
       <li><a href="#sideedge">SideEdge — 无需离开当前应用即可启动应用对</a></li>
       <li><a href="#app-pair-alternative">面向 Pixel 的三星应用对替代方案</a></li>
       <li><a href="#android15">Android 15/16 难题 — 以及大多数竞品为何停摆</a></li>
@@ -218,6 +219,44 @@
       <li><strong>Gmail + Slack</strong> —— 工作分流</li>
       <li><strong>计算器 + Chrome</strong> —— 跨标签页比价</li>
     </ul>
+    <h3>备份与导出</h3>
+    <p>有个细节容易被忽略，但值得单独提一下：应用对数据可以导出为备份文件。听上去不起眼，但同品类的几款竞品把应用对存在应用私有目录里，没有任何导出途径——换手机就意味着手动重建所有应用对。我们一开始就把备份/恢复做成一流功能，正是为了让 Pixel 到 Pixel 的迁移能在几秒内恢复整套配置。</p>
+    <h3>桌面保持整洁</h3>
+    <p>另一个需要提前说明的设计取舍：默认情况下，<strong>应用对都存在于应用内部 —— 不会创建桌面图标</strong>。原因一半是为了简洁（桌面不会被应用对图标堆满），一半是出于架构考虑 —— 应用不会被特定启动器（Pixel、Nova 等）所绑定。正如第 3 节所述，基于快捷方式的启动器正是 Android 15 和 16 过渡时最容易失效的那一类；把操作留在应用内部，可以让换机迁移更顺滑。</p>
+    <p>一个可选的"固定到桌面"功能让 Pro 用户可以直接从桌面图标一键启动应用对。我们希望保留原本"桌面保持简洁"的姿态，同时也回应"想直接从桌面图标启动分屏"的需求。桌面上显示的图标把两款应用图标上下堆叠，使应用对在视觉上和普通启动器图标区分开。</p>
+    <h3>按应用对的屏幕方向</h3>
+    <p>
+      点按应用对 ⋮ 菜单旁边的图标，即可切换该应用对的屏幕方向。
+    </p>
+    <ul style="padding-left:20px;margin-bottom:18px;">
+      <li><strong>关闭</strong> —— 默认状态，图标显示为浅灰</li>
+      <li><strong>自动旋转</strong> —— 跟随持机方向旋转</li>
+      <li><strong>竖屏锁定</strong></li>
+      <li><strong>横屏锁定</strong></li>
+    </ul>
+    <p>
+      各自适合的场景：
+    </p>
+    <ul style="padding-left:20px;margin-bottom:18px;">
+      <li><strong>YouTube + X 锁定横屏</strong> —— 点开的瞬间即以横屏分屏打开</li>
+      <li><strong>Maps + 音乐锁定竖屏</strong> —— 即使车载支架倾斜，也保持竖屏</li>
+    </ul>
+  </section>
+
+  <!-- guides-cards -->
+  <section id="guides">
+    <h2>实用的使用技巧</h2>
+    <p>与其他应用或 Android 的功能搭配使用，分屏的用途会更广。</p>
+    <h3>边看 YouTube，边用三个画面</h3>
+    <a href="three-screens/" style="display:flex; gap:18px; align-items:center; padding:16px; border:1px solid #cbd5e1; border-radius:12px; background:#fff; text-decoration:none; color:inherit; box-shadow:0 2px 8px rgba(15,23,42,0.06);">
+      <img src="../assets/three-screens/hero.webp" alt="显示 YouTube 小窗和上下分屏三个画面的 Android 手机" style="width:88px; height:auto; border-radius:8px; flex-shrink:0; margin:0; box-shadow:0 2px 6px rgba(0,0,0,0.12);">
+      <span>
+        <span style="display:block; font-size:19px; font-weight:700; color:var(--text); margin-bottom:6px;">如何在 Android 上同时使用三个应用</span>
+        <span style="display:block; font-size:15px; color:#475569; line-height:1.6;">用小窗播放 YouTube，同时将两个应用上下并排的操作步骤。</span>
+        <span style="display:inline-block; margin-top:8px; font-size:14px; font-weight:600; color:#3A7AFE;">阅读 →</span>
+      </span>
+    </a>
+    <h3>在车上使用</h3>
     <p>有一个我们没料到的使用场景：车里。一位用户告诉我们，他在车载的 Android AI 盒子上运行 Split Screen Launcher，导航配音乐时用 <strong>Maps + Spotify</strong>，给副驾座上的人则切换到 <strong>Maps + Netflix</strong>。由于启动一个应用对只需轻点一下，它比在最近任务菜单里长按操作更适合车机。</p>
     <div class="callout">
       <strong>在车机上使用的朋友：</strong> 在 Android 12 及更早版本上，分屏需要用到无障碍服务。部分车机每次完全断电后，无障碍服务会被关闭，所以可能需要每次重新开启。在 Android 12L 及更高版本上，分屏无需无障碍服务。建议在免费试用期内，确认车机关机过夜后分屏是否仍能正常使用。
@@ -253,32 +292,17 @@
         <figcaption>选择你想启动的已保存应用对。</figcaption>
       </figure>
     </div>
-    <h3>备份与导出</h3>
-    <p>有个细节容易被忽略，但值得单独提一下：应用对数据可以导出为备份文件。听上去不起眼，但同品类的几款竞品把应用对存在应用私有目录里，没有任何导出途径——换手机就意味着手动重建所有应用对。我们一开始就把备份/恢复做成一流功能，正是为了让 Pixel 到 Pixel 的迁移能在几秒内恢复整套配置。</p>
-    <h3>桌面保持整洁</h3>
-    <p>另一个需要提前说明的设计取舍：默认情况下，<strong>应用对都存在于应用内部 —— 不会创建桌面图标</strong>。原因一半是为了简洁（桌面不会被应用对图标堆满），一半是出于架构考虑 —— 应用不会被特定启动器（Pixel、Nova 等）所绑定。正如第 3 节所述，基于快捷方式的启动器正是 Android 15 和 16 过渡时最容易失效的那一类；把操作留在应用内部，可以让换机迁移更顺滑。</p>
-    <p>一个可选的"固定到桌面"功能让 Pro 用户可以直接从桌面图标一键启动应用对。我们希望保留原本"桌面保持简洁"的姿态，同时也回应"想直接从桌面图标启动分屏"的需求。桌面上显示的图标把两款应用图标上下堆叠，使应用对在视觉上和普通启动器图标区分开。</p>
-    <h3>按应用对的屏幕方向</h3>
+    <h3>并排打开两个相同的应用</h3>
     <p>
-      点按应用对 ⋮ 菜单旁边的图标，即可切换该应用对的屏幕方向。
+      上下两侧也可以选择同一个应用来创建应用对。例如打开两个 Chrome，对比查看不同的网页，或者并排放两张 Google Keep 笔记（3.1.20 及以上版本，Android 12L 及以上）。
     </p>
-    <ul style="padding-left:20px;margin-bottom:18px;">
-      <li><strong>关闭</strong> —— 默认状态，图标显示为浅灰</li>
-      <li><strong>自动旋转</strong> —— 跟随持机方向旋转</li>
-      <li><strong>竖屏锁定</strong></li>
-      <li><strong>横屏锁定</strong></li>
-    </ul>
     <p>
-      各自适合的场景：
+      我们已在 Chrome、Google Keep、Google 文档和 Google 表格上确认过可以使用。部分应用可能无法打开第二个窗口，而只会以全屏方式打开一个。另外，即使打开了两个窗口，也无法保证在该应用内部的各项操作都正常。
     </p>
-    <ul style="padding-left:20px;margin-bottom:18px;">
-      <li><strong>YouTube + X 锁定横屏</strong> —— 点开的瞬间即以横屏分屏打开</li>
-      <li><strong>Maps + 音乐锁定竖屏</strong> —— 即使车载支架倾斜，也保持竖屏</li>
-    </ul>
-    <!-- three-screens-link -->
-    <p style="margin-top: 24px; padding: 14px 18px; background: #EFF6FF; border-radius: 8px;">
-      ▶ <a href="three-screens/" style="font-weight: 600;">如何在 Android 上同时使用三个应用</a>
-    </p>
+    <figure>
+      <img src="../assets/same-app/chrome-x2.webp" alt="上下打开两个 Chrome 的画面，上方打开京都的页面，下方打开大阪的页面" style="max-width:560px; box-shadow:none;">
+      <figcaption>打开应用对后，Chrome 会上下各开一个。这是上方打开京都、下方打开大阪并对比查看的示例。</figcaption>
+    </figure>
   </section>
 
   <section id="sideedge">

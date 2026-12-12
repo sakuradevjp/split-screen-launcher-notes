@@ -167,6 +167,7 @@
     <ol>
       <li><a href="#background">Hintergrund: Warum „App Pair" unter Android wichtig ist</a></li>
       <li><a href="#what-is">Was Split Screen Launcher tatsächlich macht</a></li>
+      <li><a href="#guides">Praktische Einsatzmöglichkeiten</a></li>
       <li><a href="#sideedge">SideEdge – starte deine Paare, ohne die gerade verwendete App zu verlassen</a></li>
       <li><a href="#app-pair-alternative">Eine Samsung-App-Pair-Alternative für Pixel</a></li>
       <li><a href="#android15">Das Android-15/16-Problem – und warum die meisten Mitbewerber ausfielen</a></li>
@@ -218,6 +219,44 @@
       <li><strong>Gmail + Slack</strong> – Arbeits-Triage</li>
       <li><strong>Taschenrechner + Chrome</strong> – Preisvergleich zwischen Tabs</li>
     </ul>
+    <h3>Backup und Export</h3>
+    <p>Ein leicht zu übersehendes Detail, das wir aber gesondert erwähnen: Die Paardaten lassen sich in eine Sicherungsdatei exportieren. Klingt belanglos, aber mehrere Konkurrenten in dieser Kategorie legen ihre Paare im privaten App-Speicher ab – ohne Exportpfad. Ein Handywechsel bedeutet dort, jedes Paar von Hand neu anzulegen. Wir haben Backup/Restore gerade deshalb von Anfang an als erstklassige Funktion eingebaut, damit ein Wechsel von Pixel zu Pixel den gesamten Satz in Sekunden wiederherstellt.</p>
+    <h3>Ein aufgeräumter Homescreen</h3>
+    <p>Eine weitere Design-Entscheidung, die wir vorab ansprechen sollten: Standardmäßig <strong>leben Paare innerhalb der App – es werden keine Homescreen-Symbole angelegt</strong>. Der Grund liegt teils in der Schlichtheit (der Homescreen wird nicht mit Paar-Symbolen zugemüllt) und teils in der Architektur – die App ist nicht an einen bestimmten Launcher (Pixel, Nova etc.) gebunden. Wie in Abschnitt 3 angemerkt, sind Launcher, die auf Verknüpfungen setzen, genau die, die bei Android-15- und 16-Übergängen gerne brechen; innerhalb der App zu bleiben macht den Wechsel von Gerät zu Gerät reibungsärmer.</p>
+    <p>Eine optionale „An den Homescreen anheften"-Aktion lässt Pro-Nutzer ein Paar mit einem einzigen Tipp direkt vom Homescreen aus starten. Wir wollten die ursprüngliche Haltung „Homescreen schlicht halten" beibehalten und gleichzeitig dem Wunsch „Ich möchte den Splitscreen direkt von einem Homescreen-Symbol aus starten" gerecht werden. Das auf dem Homescreen angezeigte Symbol stapelt die beiden App-Symbole vertikal, sodass das Paar visuell von normalen Launcher-Symbolen unterscheidbar bleibt.</p>
+    <h3>Bildschirmausrichtung pro Paar</h3>
+    <p>
+      Ein Tipp auf das Symbol neben dem ⋮-Menü eines Paars schaltet dessen Bildschirmausrichtung weiter.
+    </p>
+    <ul style="padding-left:20px;margin-bottom:18px;">
+      <li><strong>Aus</strong> – die Standardeinstellung; das Symbol ist ausgegraut</li>
+      <li><strong>Automatische Drehung</strong> – folgt der Haltung deines Geräts</li>
+      <li><strong>Hochformat fixiert</strong></li>
+      <li><strong>Querformat fixiert</strong></li>
+    </ul>
+    <p>
+      Wo sich das jeweils lohnt:
+    </p>
+    <ul style="padding-left:20px;margin-bottom:18px;">
+      <li><strong>YouTube + X auf Querformat fixiert</strong> – der Split öffnet sich beim Tippen sofort im Querformat</li>
+      <li><strong>Maps + Musik auf Hochformat fixiert</strong> – bleibt hochformatig, auch wenn sich die Autohalterung neigt</li>
+    </ul>
+  </section>
+
+  <!-- guides-cards -->
+  <section id="guides">
+    <h2>Praktische Einsatzmöglichkeiten</h2>
+    <p>In Kombination mit anderen Apps und Android-Funktionen lässt sich der Splitscreen noch vielseitiger nutzen.</p>
+    <h3>Drei Bildschirme: YouTube schauen und dabei Splitscreen nutzen</h3>
+    <a href="three-screens/" style="display:flex; gap:18px; align-items:center; padding:16px; border:1px solid #cbd5e1; border-radius:12px; background:#fff; text-decoration:none; color:inherit; box-shadow:0 2px 8px rgba(15,23,42,0.06);">
+      <img src="../assets/three-screens/hero.webp" alt="Android-Smartphone mit einem kleinen YouTube-Fenster und einem Splitscreen mit zwei Apps übereinander" style="width:88px; height:auto; border-radius:8px; flex-shrink:0; margin:0; box-shadow:0 2px 6px rgba(0,0,0,0.12);">
+      <span>
+        <span style="display:block; font-size:19px; font-weight:700; color:var(--text); margin-bottom:6px;">Drei Apps gleichzeitig auf Android nutzen</span>
+        <span style="display:block; font-size:15px; color:#475569; line-height:1.6;">So spielst du YouTube in einem kleinen Fenster ab und ordnest gleichzeitig zwei Apps übereinander an.</span>
+        <span style="display:inline-block; margin-top:8px; font-size:14px; font-weight:600; color:#3A7AFE;">Lesen →</span>
+      </span>
+    </a>
+    <h3>Im Auto nutzen</h3>
     <p>Ein Anwendungsfall, den wir nicht erwartet hatten: das Auto. Ein Nutzer erzählte uns, dass er Split Screen Launcher auf der Android-KI-Box in seinem Fahrzeug nutzt und <strong>Maps + Spotify</strong> für Navigation mit Musik paart – und auf <strong>Maps + Netflix</strong> umschaltet für die Person auf dem Beifahrersitz. Weil ein Paar mit einem einzigen Tipp startet, passt das viel besser zu einem Infotainment-System als das lange Drücken durch das Übersichtsmenü.</p>
     <div class="callout">
       <strong>Nutzung im Autoradio:</strong> Unter Android 12 und früher nutzt der Splitscreen den Bedienungshilfen-Dienst. Bei manchen Autoradios werden die Bedienungshilfen bei jedem vollständigen Herunterfahren ausgeschaltet, sodass du sie unter Umständen jedes Mal wieder einschalten musst. Ab Android 12L funktioniert der Splitscreen ohne den Bedienungshilfen-Dienst. Prüfe während des kostenlosen Testzeitraums, ob es auch funktioniert, nachdem das Autoradio eine Nacht lang ausgeschaltet war.
@@ -253,32 +292,17 @@
         <figcaption>Du wählst das gespeicherte Paar aus, das du starten möchtest.</figcaption>
       </figure>
     </div>
-    <h3>Backup und Export</h3>
-    <p>Ein leicht zu übersehendes Detail, das wir aber gesondert erwähnen: Die Paardaten lassen sich in eine Sicherungsdatei exportieren. Klingt belanglos, aber mehrere Konkurrenten in dieser Kategorie legen ihre Paare im privaten App-Speicher ab – ohne Exportpfad. Ein Handywechsel bedeutet dort, jedes Paar von Hand neu anzulegen. Wir haben Backup/Restore gerade deshalb von Anfang an als erstklassige Funktion eingebaut, damit ein Wechsel von Pixel zu Pixel den gesamten Satz in Sekunden wiederherstellt.</p>
-    <h3>Ein aufgeräumter Homescreen</h3>
-    <p>Eine weitere Design-Entscheidung, die wir vorab ansprechen sollten: Standardmäßig <strong>leben Paare innerhalb der App – es werden keine Homescreen-Symbole angelegt</strong>. Der Grund liegt teils in der Schlichtheit (der Homescreen wird nicht mit Paar-Symbolen zugemüllt) und teils in der Architektur – die App ist nicht an einen bestimmten Launcher (Pixel, Nova etc.) gebunden. Wie in Abschnitt 3 angemerkt, sind Launcher, die auf Verknüpfungen setzen, genau die, die bei Android-15- und 16-Übergängen gerne brechen; innerhalb der App zu bleiben macht den Wechsel von Gerät zu Gerät reibungsärmer.</p>
-    <p>Eine optionale „An den Homescreen anheften"-Aktion lässt Pro-Nutzer ein Paar mit einem einzigen Tipp direkt vom Homescreen aus starten. Wir wollten die ursprüngliche Haltung „Homescreen schlicht halten" beibehalten und gleichzeitig dem Wunsch „Ich möchte den Splitscreen direkt von einem Homescreen-Symbol aus starten" gerecht werden. Das auf dem Homescreen angezeigte Symbol stapelt die beiden App-Symbole vertikal, sodass das Paar visuell von normalen Launcher-Symbolen unterscheidbar bleibt.</p>
-    <h3>Bildschirmausrichtung pro Paar</h3>
+    <h3>Dieselbe App zweimal nebeneinander</h3>
     <p>
-      Ein Tipp auf das Symbol neben dem ⋮-Menü eines Paars schaltet dessen Bildschirmausrichtung weiter.
+      Du kannst auch ein Paar anlegen, bei dem oben und unten dieselbe App gewählt ist. So kannst du zum Beispiel zwei Chrome-Fenster mit verschiedenen Seiten vergleichen oder zwei Google-Keep-Notizen nebeneinander öffnen (ab Version 3.1.20, ab Android 12L).
     </p>
-    <ul style="padding-left:20px;margin-bottom:18px;">
-      <li><strong>Aus</strong> – die Standardeinstellung; das Symbol ist ausgegraut</li>
-      <li><strong>Automatische Drehung</strong> – folgt der Haltung deines Geräts</li>
-      <li><strong>Hochformat fixiert</strong></li>
-      <li><strong>Querformat fixiert</strong></li>
-    </ul>
     <p>
-      Wo sich das jeweils lohnt:
+      Getestet haben wir das mit Chrome, Google Keep, Google Docs und Google Tabellen. Bei manchen Apps öffnet sich das zweite Fenster nicht, stattdessen wird nur ein einziges Fenster im Vollbild geöffnet. Und auch wenn sich zwei Fenster öffnen, können wir das Verhalten innerhalb der jeweiligen App nicht garantieren.
     </p>
-    <ul style="padding-left:20px;margin-bottom:18px;">
-      <li><strong>YouTube + X auf Querformat fixiert</strong> – der Split öffnet sich beim Tippen sofort im Querformat</li>
-      <li><strong>Maps + Musik auf Hochformat fixiert</strong> – bleibt hochformatig, auch wenn sich die Autohalterung neigt</li>
-    </ul>
-    <!-- three-screens-link -->
-    <p style="margin-top: 24px; padding: 14px 18px; background: #EFF6FF; border-radius: 8px;">
-      ▶ <a href="three-screens/" style="font-weight: 600;">Drei Apps gleichzeitig auf Android nutzen</a>
-    </p>
+    <figure>
+      <img src="../assets/same-app/chrome-x2.webp" alt="Zwei Chrome-Fenster übereinander: oben eine Seite zu Kyoto, unten eine Seite zu Osaka" style="max-width:560px; box-shadow:none;">
+      <figcaption>Beim Öffnen des Paars erscheint Chrome zweimal übereinander. Hier ein Beispiel: oben Kyoto, unten Osaka, zum direkten Vergleich.</figcaption>
+    </figure>
   </section>
 
   <section id="sideedge">
