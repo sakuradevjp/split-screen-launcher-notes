@@ -258,11 +258,39 @@
       </span>
     </a>
     <h3>الاستخدام في السيارة</h3>
+    <figure>
+      <img src="../assets/car/maps-music.webp" alt="شاشة مقسمة على عرض عريض: اتجاهات Google Maps على اليسار، وYouTube Music على اليمين" style="width:100%; max-width:720px;">
+      <figcaption>مثال على شاشة سيارة عريضة: تطبيق الملاحة والموسيقى جنبًا إلى جنب.</figcaption>
+    </figure>
     <p>حالة استخدام لم نتوقّعها: السيارة. أخبرنا أحد المستخدمين أنه يشغّل Split Screen Launcher على وحدة رأس السيارة (Head Unit) بنظام Android في سيارته، فيقرن <strong>Maps + Spotify</strong> للتنقّل مع الموسيقى — ويبدّل إلى <strong>Maps + Netflix</strong> لمن يجلس في مقعد الراكب. ولأن تشغيل الزوج يتم بنقرة واحدة، فإنه يناسب وحدة رأس السيارة أكثر بكثير من الضغط المطوّل عبر قائمة التطبيقات الأخيرة.</p>
+    <p>
+      يرجى عدم إطالة النظر إلى الشاشة أو تشغيلها أثناء القيادة. قم بالتبديل بين أزواج التطبيقات عند التوقف تمامًا فقط، واجعل مقاطع الفيديو للركاب فقط.
+    </p>
     <div class="callout">
       <strong>لمن يستخدمه على مشغّل سيارة:</strong> على Android 12 وما قبله، تعتمد الشاشة المقسّمة على خدمة إمكانية الوصول. في بعض مشغّلات السيارة يتم إيقاف خدمات إمكانية الوصول في كل مرة يُطفأ فيها الجهاز تمامًا، لذا قد تحتاج إلى تشغيلها من جديد في كل مرة. أما على Android 12L فأحدث، فتعمل الشاشة المقسّمة دون خدمة إمكانية الوصول. استفد من الفترة التجريبية المجانية لتتأكد أن كل شيء ما زال يعمل بعد أن يبقى المشغّل مطفأً طوال الليل.
     </div>
     <h3>شغّل أزواجك تلقائيًا — MacroDroid، Automate، Tasker</h3>
+    <div class="img-row" style="grid-template-columns:1fr 1fr;">
+      <figure>
+        <img src="../assets/shots/macrodroid/1_crop.webp" alt="قائمة Select Shortcut في MacroDroid تُظهر Split Screen ضمن الاختصارات المتاحة">
+        <figcaption>في إجراء "Launch Shortcut" داخل MacroDroid، يظهر Split Screen في قائمة "Select Shortcut".</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/shots/macrodroid/2_crop.webp" alt="Split Screen يسأل عن الزوج المحفوظ الذي تريد تشغيله">
+        <figcaption>يعرض منتقي الاختصارات بعد ذلك أزواج Split Screen المحفوظة للاختيار من بينها.</figcaption>
+      </figure>
+    </div>
+    <div class="img-row" style="grid-template-columns:1fr 1fr;">
+      <figure>
+        <img src="../assets/shots/tasker/1_crop.webp" alt="قائمة Shortcut في Tasker تُظهر Split Screen ضمن الاختصارات المتاحة">
+        <figcaption>في إجراء "Shortcut" داخل Tasker، يظهر Split Screen في القائمة.</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/shots/tasker/2_crop.webp" alt="Split Screen يسأل عن الزوج المحفوظ الذي تريد تشغيله">
+        <figcaption>اختر الزوج المحفوظ الذي تريد تشغيله.</figcaption>
+      </figure>
+    </div>
+
     <p>جاءتنا حالة استخدام أخرى لم نخطّط لها من زاوية مختلفة تمامًا: الدراجة النارية. كان راكب يستخدم التطبيق على جهاز لوحي مثبّت على المقود يريد من أتمتة MacroDroid أن تفتح زوجًا محفوظًا تلقائيًا — ماكرو يُشغَّل بتشغيل المحرّك ليفتح الشاشة المقسّمة دون أي نقرة أثناء القيادة. أصبح هذا الطلب ميزة. منذ الإصدار 3.0.4، يمكن تشغيل زوج محفوظ عبر منتقي الاختصارات القياسي في Android، فيُطلق الماكرو الشاشة المقسّمة بالطريقة ذاتها التي يُطلق بها أي إجراء آخر. إنها ميزة Pro، ومقتصرة على تشغيل الأزواج المحفوظة مسبقًا. إن كنت لا تستخدم أدوات الأتمتة فهذا لن يعنيك — لكن بالنسبة لشريحة المستخدمين الذين يقودون دون استخدام اليدين، فهي تسدّ الفجوة بين «نقرة واحدة» و«بدون نقرات».</p>
     <p>يمكنك تشغيل زوج محفوظ من MacroDroid وTasker وAutomate.</p>
     <ul style="padding-right: 20px; margin-bottom: 18px; line-height: 1.7;">
@@ -273,26 +301,6 @@
     <p>عندما تُفتح القائمة، اختر <strong>Split Screen</strong>، ثم اختر الزوج الذي تريد فتحه.</p>
     <p>في Automate، استخدام كتلة <strong>App shortcut start</strong> يمنع حفظ التدفق. استخدم <strong>App start</strong>.</p>
     <p>وقت معيّن من اليوم. اتصال Bluetooth. الوصول إلى المنزل. توصيل سماعات الرأس. تطبيقات الأتمتة يمكنها فتح زوج انطلاقًا من مختلف أنواع المحفّزات.</p>
-    <div class="img-row">
-      <figure>
-        <img src="../assets/shots/macrodroid/1.png" alt="قائمة Select Shortcut في MacroDroid تُظهر Split Screen ضمن الاختصارات المتاحة">
-        <figcaption>في إجراء "Launch Shortcut" داخل MacroDroid، يظهر Split Screen في قائمة "Select Shortcut".</figcaption>
-      </figure>
-      <figure>
-        <img src="../assets/shots/macrodroid/2.png" alt="Split Screen يسأل عن الزوج المحفوظ الذي تريد تشغيله">
-        <figcaption>يعرض منتقي الاختصارات بعد ذلك أزواج Split Screen المحفوظة للاختيار من بينها.</figcaption>
-      </figure>
-    </div>
-    <div class="img-row">
-      <figure>
-        <img src="../assets/shots/tasker/1.png" alt="قائمة Shortcut في Tasker تُظهر Split Screen ضمن الاختصارات المتاحة">
-        <figcaption>في إجراء "Shortcut" داخل Tasker، يظهر Split Screen في القائمة.</figcaption>
-      </figure>
-      <figure>
-        <img src="../assets/shots/tasker/2.png" alt="Split Screen يسأل عن الزوج المحفوظ الذي تريد تشغيله">
-        <figcaption>اختر الزوج المحفوظ الذي تريد تشغيله.</figcaption>
-      </figure>
-    </div>
     <h3>فتح التطبيق نفسه مرتين جنبًا إلى جنب</h3>
     <p>
       يمكنك أيضًا إنشاء زوج تختار فيه التطبيق نفسه للأعلى وللأسفل. مثلًا: فتح Chrome مرتين لمقارنة صفحتين مختلفتين، أو وضع ملاحظتين من Google Keep جنبًا إلى جنب (من الإصدار 3.1.20 فأحدث، وعلى Android 12L فأحدث).
@@ -301,7 +309,7 @@
       جرّبنا ذلك مع Chrome وGoogle Keep ومستندات Google وجداول بيانات Google. في بعض التطبيقات لا تُفتح النافذة الثانية، بل تُفتح نافذة واحدة فقط بملء الشاشة. وحتى عند فتح نافذتين، لا يمكننا ضمان سلوك التطبيق نفسه داخل كل نافذة.
     </p>
     <figure>
-      <img src="../assets/same-app/chrome-x2.webp" alt="Chrome مفتوح مرتين، إحداهما فوق الأخرى، مع صفحة كيوتو في الأعلى وصفحة أوساكا في الأسفل" style="max-width:560px; box-shadow:none;">
+      <img src="../assets/same-app/chrome-x2.webp" alt="Chrome مفتوح مرتين، إحداهما فوق الأخرى، مع صفحة كيوتو في الأعلى وصفحة أوساكا في الأسفل" style="width:100%; max-width:560px; box-shadow:none;">
       <figcaption>عند فتح الزوج يظهر Chrome مرتين، إحداهما فوق الأخرى. مثال: صفحة كيوتو في الأعلى وصفحة أوساكا في الأسفل للمقارنة بينهما.</figcaption>
     </figure>
   </section>

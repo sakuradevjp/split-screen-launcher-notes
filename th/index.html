@@ -258,11 +258,39 @@
       </span>
     </a>
     <h3>ใช้งานในรถ</h3>
+    <figure>
+      <img src="../assets/car/maps-music.webp" alt="หน้าจอแบ่งส่วนบนจอแสดงผลแนวกว้าง: เส้นทางจาก Google Maps ทางด้านซ้าย และ YouTube Music ทางด้านขวา" style="width:100%; max-width:720px;">
+      <figcaption>ตัวอย่างบนหน้าจอแนวกว้างในรถยนต์: แสดงแอปนำทางและแอปเพลงเคียงข้างกัน</figcaption>
+    </figure>
     <p>มีกรณีใช้งานหนึ่งที่เราไม่ได้คาดคิดมาก่อน: ในรถ ผู้ใช้คนหนึ่งบอกเราว่าเขารัน Split Screen Launcher บนกล่อง Android AI ในรถ โดยจับคู่ <strong>Maps + Spotify</strong> ไว้ใช้นำทางพร้อมฟังเพลง — และสลับไปใช้ <strong>Maps + Netflix</strong> สำหรับคนที่นั่งข้างคนขับ เพราะการเปิดคู่แอปใช้แค่แตะครั้งเดียว มันจึงเหมาะกับจอหน้าปัดในรถมากกว่าการกดค้างไล่ผ่านเมนู recents มาก</p>
+    <p>
+      โปรดอย่าจ้องมองหรือใช้งานหน้าจอขณะขับรถ ควรสลับคู่แอปเฉพาะเมื่อรถจอดสนิทแล้วเท่านั้น และเปิดวิดีโอเฉพาะเมื่อผู้โดยสารเป็นผู้รับชม
+    </p>
     <div class="callout">
       <strong>สำหรับผู้ใช้จอสเตอริโอในรถ:</strong> บน Android 12 และรุ่นก่อนหน้า โหมดแบ่งหน้าจอใช้บริการ Accessibility ในจอสเตอริโอในรถบางรุ่น บริการ Accessibility จะถูกปิดทุกครั้งที่ปิดเครื่องสนิท จึงอาจต้องเปิดใหม่ทุกครั้ง ส่วนบน Android 12L ขึ้นไป โหมดแบ่งหน้าจอทำงานได้โดยไม่ต้องใช้บริการ Accessibility ขอแนะนำให้ใช้ช่วงทดลองใช้ฟรีเพื่อตรวจสอบว่ายังใช้งานได้ตามปกติหลังจากปล่อยจอสเตอริโอทิ้งไว้ข้ามคืน
     </div>
     <h3>เปิดคู่แอปอัตโนมัติ — MacroDroid, Automate, Tasker</h3>
+    <div class="img-row" style="grid-template-columns:1fr 1fr;">
+      <figure>
+        <img src="../assets/shots/macrodroid/1_crop.webp" alt="รายการ 'Select Shortcut' ใน MacroDroid แสดง Split Screen เป็นหนึ่งในตัวเลือก">
+        <figcaption>ในการตั้งค่า Action "Launch Shortcut" ของ MacroDroid จะมี Split Screen ปรากฏอยู่ในรายการ "Select Shortcut"</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/shots/macrodroid/2_crop.webp" alt="Split Screen แสดงรายการคู่แอปที่บันทึกไว้เพื่อให้เลือก">
+        <figcaption>จากนั้นตัวเลือกช็อตคัตจะแสดงคู่แอป Split Screen ที่คุณบันทึกไว้ให้เลือก</figcaption>
+      </figure>
+    </div>
+    <div class="img-row" style="grid-template-columns:1fr 1fr;">
+      <figure>
+        <img src="../assets/shots/tasker/1_crop.webp" alt="รายการ Shortcut ใน Tasker แสดง Split Screen เป็นหนึ่งในตัวเลือก">
+        <figcaption>ในรายการการทำงาน "Shortcut" ของ Tasker จะมี Split Screen ปรากฏอยู่</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/shots/tasker/2_crop.webp" alt="Split Screen แสดงรายการคู่แอปที่บันทึกไว้เพื่อให้เลือก">
+        <figcaption>เลือกคู่แอปที่บันทึกไว้ที่ต้องการเปิด</figcaption>
+      </figure>
+    </div>
+
     <p>กรณีใช้งานที่ไม่ได้วางแผนมาอีกกรณีมาจากมุมที่แตกต่างออกไปสิ้นเชิง: รถมอเตอร์ไซค์ ผู้ขับขี่ที่ใช้แอปบนแท็บเล็ตติดแฮนด์บาร์อยากให้ระบบอัตโนมัติ MacroDroid เปิดคู่แอปที่บันทึกไว้เองโดยอัตโนมัติ — มาโครที่ทำงานเมื่อสตาร์ทเครื่อง เพื่อเปิดโหมดแบ่งหน้าจอโดยไม่ต้องแตะใด ๆ ขณะขับ คำขอนั้นกลายเป็นฟีเจอร์ ตั้งแต่เวอร์ชัน 3.0.4 คู่แอปที่บันทึกไว้สามารถเปิดผ่านตัวเลือกช็อตคัตมาตรฐานของ Android ได้ ดังนั้นมาโครจึงเรียกโหมดแบ่งหน้าจอได้เหมือนกับที่เรียกการทำงานอื่น ๆ เป็นฟีเจอร์ Pro ที่จำกัดเฉพาะการเปิดคู่แอปที่บันทึกไว้เท่านั้น ถ้าคุณไม่ได้ใช้เครื่องมืออัตโนมัติ ฟีเจอร์นี้อาจไม่มีความหมายสำหรับคุณ — แต่สำหรับผู้ใช้กลุ่มที่ใช้งานมือฟรีระหว่างเดินทาง มันเป็นการเชื่อมช่องว่างระหว่าง "แตะครั้งเดียว" กับ "ไม่ต้องแตะเลย"</p>
     <p>คุณสามารถเรียกคู่แอปที่บันทึกไว้ได้จาก MacroDroid, Tasker และ Automate</p>
     <ul style="padding-left: 20px; margin-bottom: 18px; line-height: 1.7;">
@@ -273,26 +301,6 @@
     <p>เมื่อรายการเปิดขึ้น ให้เลือก Split Screen แล้วเลือกคู่แอปที่ต้องการเปิด</p>
     <p>ใน Automate หากใช้บล็อก <strong>App shortcut start</strong> จะไม่สามารถบันทึกโฟลว์ได้ ให้ใช้ <strong>App start</strong></p>
     <p>เวลาใดเวลาหนึ่งของวัน การเชื่อมต่อ Bluetooth การกลับถึงบ้าน การเสียบหูฟัง แอปอัตโนมัติเรียกคู่แอปขึ้นมาได้จากตัวกระตุ้นหลากหลายรูปแบบ</p>
-    <div class="img-row">
-      <figure>
-        <img src="../assets/shots/macrodroid/1.png" alt="รายการ 'Select Shortcut' ใน MacroDroid แสดง Split Screen เป็นหนึ่งในตัวเลือก">
-        <figcaption>ในการตั้งค่า Action "Launch Shortcut" ของ MacroDroid จะมี Split Screen ปรากฏอยู่ในรายการ "Select Shortcut"</figcaption>
-      </figure>
-      <figure>
-        <img src="../assets/shots/macrodroid/2.png" alt="Split Screen แสดงรายการคู่แอปที่บันทึกไว้เพื่อให้เลือก">
-        <figcaption>จากนั้นตัวเลือกช็อตคัตจะแสดงคู่แอป Split Screen ที่คุณบันทึกไว้ให้เลือก</figcaption>
-      </figure>
-    </div>
-    <div class="img-row">
-      <figure>
-        <img src="../assets/shots/tasker/1.png" alt="รายการ Shortcut ใน Tasker แสดง Split Screen เป็นหนึ่งในตัวเลือก">
-        <figcaption>ในรายการการทำงาน "Shortcut" ของ Tasker จะมี Split Screen ปรากฏอยู่</figcaption>
-      </figure>
-      <figure>
-        <img src="../assets/shots/tasker/2.png" alt="Split Screen แสดงรายการคู่แอปที่บันทึกไว้เพื่อให้เลือก">
-        <figcaption>เลือกคู่แอปที่บันทึกไว้ที่ต้องการเปิด</figcaption>
-      </figure>
-    </div>
     <h3>เปิดแอปเดียวกัน 2 หน้าต่างคู่กัน</h3>
     <p>
       คุณสร้างคู่แอปที่เลือกแอปเดียวกันทั้งบนและล่างได้ด้วย เช่น เปิด Chrome 2 หน้าต่างเพื่อเปรียบเทียบคนละหน้าเว็บ หรือวางโน้ตของ Google Keep 2 แผ่นเคียงกัน (ใช้ได้ตั้งแต่เวอร์ชัน 3.1.20 และ Android 12L ขึ้นไป)
@@ -301,7 +309,7 @@
       เราตรวจสอบการทำงานแล้วกับ Chrome, Google Keep, Google เอกสาร และ Google ชีต แต่บางแอปอาจไม่เปิดหน้าต่างที่สอง และเปิดเพียงหน้าต่างเดียวแบบเต็มหน้าจอ นอกจากนี้ แม้จะเปิดได้ 2 หน้าต่าง เราก็ไม่สามารถรับประกันการทำงานภายในแอปนั้นได้
     </p>
     <figure>
-      <img src="../assets/same-app/chrome-x2.webp" alt="หน้าจอที่เปิด Chrome 2 หน้าต่างซ้อนบนล่าง โดยด้านบนเปิดหน้าเกียวโต และด้านล่างเปิดหน้าโอซาก้า" style="max-width:560px; box-shadow:none;">
+      <img src="../assets/same-app/chrome-x2.webp" alt="หน้าจอที่เปิด Chrome 2 หน้าต่างซ้อนบนล่าง โดยด้านบนเปิดหน้าเกียวโต และด้านล่างเปิดหน้าโอซาก้า" style="width:100%; max-width:560px; box-shadow:none;">
       <figcaption>เมื่อเปิดคู่แอป Chrome จะขึ้นมา 2 หน้าต่างบนล่าง ตัวอย่างนี้เปิดเกียวโตด้านบนและโอซาก้าด้านล่างเพื่อเปรียบเทียบกัน</figcaption>
     </figure>
   </section>

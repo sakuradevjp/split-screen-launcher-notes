@@ -568,13 +568,41 @@
       </span>
     </a>
     <h3>Using it in a car</h3>
+    <figure>
+      <img src="assets/car/maps-music.webp" alt="Split screen on a wide display: Google Maps directions on the left, YouTube Music on the right" style="width:100%; max-width:720px;">
+      <figcaption>An example on a wide in-car screen: navigation and music side by side.</figcaption>
+    </figure>
     <p>
       One use case we didn't anticipate: the car. A user told us they run Split Screen Launcher on the Android AI box in their vehicle, pairing <strong>Maps + Spotify</strong> for navigation with music — and switching to <strong>Maps + Netflix</strong> for whoever's in the passenger seat. Because launching a pair is a single tap, it suits a car head-unit far better than long-pressing through the recents menu.
+    </p>
+    <p>
+      Don't keep looking at the screen or operate it while driving. Switch pairs only when you're stopped, and keep videos for passengers.
     </p>
     <div class="callout">
       <strong>Using it on a car stereo:</strong> On Android 12 and earlier, split screen uses the Accessibility service. Some car stereos switch accessibility services off every time they fully power down, so you may need to turn it back on each time. On Android 12L or later, split screen works without the Accessibility service. Use the free trial to check that it still works after the stereo has been off overnight.
     </div>
     <h3>Trigger your pairs automatically — MacroDroid, Automate, Tasker</h3>
+    <div class="img-row" style="grid-template-columns:1fr 1fr;">
+      <figure>
+        <img src="assets/shots/macrodroid/1_crop.webp" alt="MacroDroid's Select Shortcut list showing Split Screen among the available shortcuts">
+        <figcaption>In MacroDroid's "Launch Shortcut" action, Split Screen shows up in the "Select Shortcut" list.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/shots/macrodroid/2_crop.webp" alt="Split Screen asking which saved pair to launch">
+        <figcaption>The shortcut picker then shows your saved Split Screen pairs to choose from.</figcaption>
+      </figure>
+    </div>
+    <div class="img-row" style="grid-template-columns:1fr 1fr;">
+      <figure>
+        <img src="assets/shots/tasker/1_crop.webp" alt="Tasker's Shortcut list showing Split Screen among the available shortcuts">
+        <figcaption>In Tasker's "Shortcut" action, Split Screen shows up in the list.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/shots/tasker/2_crop.webp" alt="Split Screen asking which saved pair to launch">
+        <figcaption>Pick the saved pair you want to launch.</figcaption>
+      </figure>
+    </div>
+
     <p>
       Another use case we didn't plan for came from a completely different corner: a motorcycle. A rider using the app on a handlebar-mounted tablet wanted their MacroDroid automation to bring up a saved pair on its own — an ignition-triggered macro that opens the split with no taps while riding. That request became a feature. As of version 3.0.4, a saved pair can be launched through Android's standard shortcut picker, so a macro fires the split the same way it fires any other action. It's a Pro feature, strictly limited to launching your pre-saved pairs. If you don't use automation tools this won't matter to you — but for the hands-free, on-the-road corner of our users, it closes the gap between "one tap" and "no taps."
     </p>
@@ -595,26 +623,6 @@
     <p>
       A time of day. A Bluetooth connection. Arriving home. Plugging in headphones. Automation apps can bring up an app pair from all sorts of triggers.
     </p>
-    <div class="img-row">
-      <figure>
-        <img src="assets/shots/macrodroid/1.png" alt="MacroDroid's Select Shortcut list showing Split Screen among the available shortcuts">
-        <figcaption>In MacroDroid's "Launch Shortcut" action, Split Screen shows up in the "Select Shortcut" list.</figcaption>
-      </figure>
-      <figure>
-        <img src="assets/shots/macrodroid/2.png" alt="Split Screen asking which saved pair to launch">
-        <figcaption>The shortcut picker then shows your saved Split Screen pairs to choose from.</figcaption>
-      </figure>
-    </div>
-    <div class="img-row">
-      <figure>
-        <img src="assets/shots/tasker/1.png" alt="Tasker's Shortcut list showing Split Screen among the available shortcuts">
-        <figcaption>In Tasker's "Shortcut" action, Split Screen shows up in the list.</figcaption>
-      </figure>
-      <figure>
-        <img src="assets/shots/tasker/2.png" alt="Split Screen asking which saved pair to launch">
-        <figcaption>Pick the saved pair you want to launch.</figcaption>
-      </figure>
-    </div>
     <h3>Two of the same app, side by side</h3>
     <p>
       You can also make a pair with the same app on both the top and the bottom. For example, open two Chrome windows to compare different pages, or put two Google Keep notes next to each other (version 3.1.20 or later, Android 12L or later).
@@ -623,7 +631,7 @@
       We have checked this with Chrome, Google Keep, Google Docs, and Google Sheets. With some apps, the second window does not open and only one app opens in full screen. Even when two windows do open, we cannot guarantee how the app behaves inside them.
     </p>
     <figure>
-      <img src="assets/same-app/chrome-x2.webp" alt="Two Chrome windows open one above the other, with a Kyoto page on top and an Osaka page below" style="max-width:560px; box-shadow:none;">
+      <img src="assets/same-app/chrome-x2.webp" alt="Two Chrome windows open one above the other, with a Kyoto page on top and an Osaka page below" style="width:100%; max-width:560px; box-shadow:none;">
       <figcaption>Opening the pair shows two Chrome windows, top and bottom. Here, Kyoto is open on top and Osaka below, so the two can be compared.</figcaption>
     </figure>
   </section>

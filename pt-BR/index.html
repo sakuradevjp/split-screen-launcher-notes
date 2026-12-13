@@ -258,11 +258,39 @@
       </span>
     </a>
     <h3>Usar no carro</h3>
+    <figure>
+      <img src="../assets/car/maps-music.webp" alt="Tela dividida em formato widescreen: rotas do Google Maps à esquerda e YouTube Music à direita" style="width:100%; max-width:720px;">
+      <figcaption>Exemplo em uma tela widescreen automotiva: navegação e música lado a lado.</figcaption>
+    </figure>
     <p>Um caso de uso que não imaginávamos: o carro. Um usuário nos contou que roda o Split Screen Launcher na central multimídia Android com IA do veículo dele, pareando <strong>Maps + Spotify</strong> para navegação com música — e trocando para <strong>Maps + Netflix</strong> para quem está no banco do carona. Como abrir um par é um único toque, isso combina muito melhor com a central do carro do que ficar segurando os botões pelo menu de recentes.</p>
+    <p>
+      Não fique olhando para a tela nem mexa no aparelho enquanto dirige. Troque os pares apenas com o carro parado e deixe os vídeos somente para os passageiros.
+    </p>
     <div class="callout">
       <strong>Para quem usa em central multimídia de carro:</strong> No Android 12 e anteriores, a tela dividida usa o Serviço de Acessibilidade. Em algumas centrais multimídia de carro, a Acessibilidade acaba sendo desativada toda vez que o aparelho desliga por completo, então talvez seja preciso ativá-la de novo a cada vez. No Android 12L ou mais novo, a tela dividida funciona sem o Serviço de Acessibilidade. Aproveite o teste gratuito para conferir se tudo continua funcionando depois que a central ficou desligada durante a noite.
     </div>
     <h3>Acione seus pares automaticamente — MacroDroid, Automate, Tasker</h3>
+    <div class="img-row" style="grid-template-columns:1fr 1fr;">
+      <figure>
+        <img src="../assets/shots/macrodroid/1_crop.webp" alt="Lista 'Select Shortcut' do MacroDroid mostrando o Split Screen entre os atalhos disponíveis">
+        <figcaption>Na ação "Launch Shortcut" do MacroDroid, o Split Screen aparece na lista "Select Shortcut".</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/shots/macrodroid/2_crop.webp" alt="Split Screen perguntando qual par salvo deve ser aberto">
+        <figcaption>O seletor de atalhos exibe então os pares do Split Screen que você salvou para escolher.</figcaption>
+      </figure>
+    </div>
+    <div class="img-row" style="grid-template-columns:1fr 1fr;">
+      <figure>
+        <img src="../assets/shots/tasker/1_crop.webp" alt="Tela do Tasker mostrando o Split Screen na lista de atalhos">
+        <figcaption>Na ação "Shortcut" do Tasker, o Split Screen aparece na lista.</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/shots/tasker/2_crop.webp" alt="Split Screen perguntando qual par salvo deve ser aberto">
+        <figcaption>Você escolhe o par salvo que quer abrir.</figcaption>
+      </figure>
+    </div>
+
     <p>
       Outro caso de uso que não planejávamos chegou de um canto completamente diferente: uma moto. Um motociclista que usa o app num tablet fixado no guidão queria que a automação do MacroDroid abrisse um par salvo por conta própria — um macro disparado pela ignição que abre a tela dividida sem nenhum toque durante o trajeto. Esse pedido virou funcionalidade. A partir da versão 3.0.4, um par salvo pode ser aberto pelo seletor de atalhos padrão do Android, de modo que o macro dispara a tela dividida da mesma forma que dispara qualquer outra ação. É um recurso Pro, estritamente limitado a abrir seus pares já salvos. Se você não usa ferramentas de automação, isso não vai fazer diferença — mas para o segmento de usuários que precisa de mãos livres na estrada, ela fecha a lacuna entre "um toque" e "zero toques".
     </p>
@@ -283,26 +311,6 @@
     <p>
       Um horário do dia. Uma conexão Bluetooth. Chegar em casa. Conectar o fone de ouvido. Os apps de automação podem abrir um par a partir de todo tipo de gatilho.
     </p>
-    <div class="img-row">
-      <figure>
-        <img src="../assets/shots/macrodroid/1.png" alt="Lista 'Select Shortcut' do MacroDroid mostrando o Split Screen entre os atalhos disponíveis">
-        <figcaption>Na ação "Launch Shortcut" do MacroDroid, o Split Screen aparece na lista "Select Shortcut".</figcaption>
-      </figure>
-      <figure>
-        <img src="../assets/shots/macrodroid/2.png" alt="Split Screen perguntando qual par salvo deve ser aberto">
-        <figcaption>O seletor de atalhos exibe então os pares do Split Screen que você salvou para escolher.</figcaption>
-      </figure>
-    </div>
-    <div class="img-row">
-      <figure>
-        <img src="../assets/shots/tasker/1.png" alt="Tela do Tasker mostrando o Split Screen na lista de atalhos">
-        <figcaption>Na ação "Shortcut" do Tasker, o Split Screen aparece na lista.</figcaption>
-      </figure>
-      <figure>
-        <img src="../assets/shots/tasker/2.png" alt="Split Screen perguntando qual par salvo deve ser aberto">
-        <figcaption>Você escolhe o par salvo que quer abrir.</figcaption>
-      </figure>
-    </div>
     <h3>Dois do mesmo app lado a lado</h3>
     <p>
       Também é possível criar um par com o mesmo app em cima e embaixo. Você pode abrir dois Chrome para comparar páginas diferentes, ou deixar duas notas do Google Keep lado a lado (a partir da versão 3.1.20, no Android 12L ou superior).
@@ -311,7 +319,7 @@
       Testamos o funcionamento com Chrome, Google Keep, Documentos Google e Planilhas Google. Em alguns apps, a segunda janela não abre e só uma janela em tela cheia é aberta. E, mesmo quando as duas abrem, não podemos garantir o comportamento dentro do app.
     </p>
     <figure>
-      <img src="../assets/same-app/chrome-x2.webp" alt="Dois Chrome abertos um em cima do outro, com uma página sobre Quioto em cima e outra sobre Osaka embaixo" style="max-width:560px; box-shadow:none;">
+      <img src="../assets/same-app/chrome-x2.webp" alt="Dois Chrome abertos um em cima do outro, com uma página sobre Quioto em cima e outra sobre Osaka embaixo" style="width:100%; max-width:560px; box-shadow:none;">
       <figcaption>Ao abrir o par, o Chrome aparece duas vezes, uma em cima e outra embaixo. Exemplo: Quioto em cima e Osaka embaixo, para comparar.</figcaption>
     </figure>
   </section>

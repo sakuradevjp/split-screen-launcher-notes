@@ -258,11 +258,39 @@
       </span>
     </a>
     <h3>Usarla in auto</h3>
+    <figure>
+      <img src="../assets/car/maps-music.webp" alt="Schermo diviso su un display panoramico: indicazioni di Google Maps a sinistra e YouTube Music a destra" style="width:100%; max-width:720px;">
+      <figcaption>Esempio su uno schermo panoramico per auto: navigazione e musica affiancate.</figcaption>
+    </figure>
     <p>Un caso d'uso che non avevamo previsto: l'auto. Un utente ci ha raccontato di usare Split Screen Launcher sull'AI box Android del proprio veicolo, abbinando <strong>Maps + Spotify</strong> per la navigazione con la musica — e passando a <strong>Maps + Netflix</strong> per chi siede sul sedile del passeggero. Dato che lanciare una coppia è un singolo tocco, si adatta a un sistema di infotainment molto meglio del tenere premuto nel menu delle Recenti.</p>
+    <p>
+      Non continuare a guardare lo schermo né utilizzarlo mentre guidi. Cambia coppia di app solo a veicolo fermo e lascia i video esclusivamente ai passeggeri.
+    </p>
     <div class="callout">
       <strong>Se la usi su un'autoradio:</strong> Su Android 12 e versioni precedenti, lo schermo diviso usa il Servizio di Accessibilità. Su alcune autoradio i servizi di accessibilità vengono disattivati a ogni spegnimento completo, quindi potrebbe essere necessario riattivarlo ogni volta. Su Android 12L o successivi, lo schermo diviso funziona senza il Servizio di Accessibilità. Usa la prova gratuita per verificare che funzioni ancora dopo che l'autoradio è rimasta spenta tutta la notte.
     </div>
     <h3>Attiva le tue coppie in automatico — MacroDroid, Automate, Tasker</h3>
+    <div class="img-row" style="grid-template-columns:1fr 1fr;">
+      <figure>
+        <img src="../assets/shots/macrodroid/1_crop.webp" alt="Nell'azione &quot;Launch Shortcut&quot; di MacroDroid, Split Screen compare nell'elenco &quot;Select Shortcut&quot;">
+        <figcaption>Nell'azione "Launch Shortcut" di MacroDroid, Split Screen compare nell'elenco "Select Shortcut".</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/shots/macrodroid/2_crop.webp" alt="Dopo aver selezionato Split Screen, l'app chiede quale coppia salvata lanciare — la macro avvia quella divisione a mani libere">
+        <figcaption>Il selettore di scorciatoie mostra poi le coppie di Split Screen salvate tra cui scegliere.</figcaption>
+      </figure>
+    </div>
+    <div class="img-row" style="grid-template-columns:1fr 1fr;">
+      <figure>
+        <img src="../assets/shots/tasker/1_crop.webp" alt="Nell'azione &quot;Shortcut&quot; di Tasker, Split Screen compare tra le opzioni dell'elenco">
+        <figcaption>Nell'azione "Shortcut" di Tasker, Split Screen compare nell'elenco.</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/shots/tasker/2_crop.webp" alt="Split Screen che chiede quale coppia salvata avviare in Tasker">
+        <figcaption>Scegli la coppia salvata che vuoi avviare.</figcaption>
+      </figure>
+    </div>
+
     <p>Un altro caso d'uso inatteso è arrivato da un angolo completamente diverso: una moto. Un motociclista che usa l'app su un tablet montato sul manubrio voleva che la sua automazione MacroDroid aprisse da sola una coppia salvata — una macro attivata dall'accensione del motore che avvia lo schermo diviso senza alcun tocco durante la marcia. Quella richiesta è diventata una funzione. Dalla versione 3.0.4, una coppia salvata può essere lanciata tramite il selettore standard di scorciatoie di Android, così una macro attiva la divisione esattamente come attiva qualsiasi altra azione. È una funzione Pro, strettamente limitata al lancio delle coppie pre-salvate. Se non usi strumenti di automazione questo non ti riguarderà — ma per chi usa il telefono in viaggio a mani libere, colma il divario tra "un tocco" e "nessun tocco".</p>
     <p>
       Puoi richiamare le coppie salvate da MacroDroid, Tasker e Automate.
@@ -279,26 +307,6 @@
       Su Automate, il blocco <strong>App shortcut start</strong> non permette di salvare il flusso. Usa <strong>App start</strong>.
     </p>
     <p>Un orario del giorno. Una connessione Bluetooth. Il rientro a casa. Il collegamento delle cuffie. Le app di automazione possono richiamare una coppia da ogni genere di innesco.</p>
-    <div class="img-row">
-      <figure>
-        <img src="../assets/shots/macrodroid/1.png" alt="Nell'azione &quot;Launch Shortcut&quot; di MacroDroid, Split Screen compare nell'elenco &quot;Select Shortcut&quot;">
-        <figcaption>Nell'azione "Launch Shortcut" di MacroDroid, Split Screen compare nell'elenco "Select Shortcut".</figcaption>
-      </figure>
-      <figure>
-        <img src="../assets/shots/macrodroid/2.png" alt="Dopo aver selezionato Split Screen, l'app chiede quale coppia salvata lanciare — la macro avvia quella divisione a mani libere">
-        <figcaption>Il selettore di scorciatoie mostra poi le coppie di Split Screen salvate tra cui scegliere.</figcaption>
-      </figure>
-    </div>
-    <div class="img-row">
-      <figure>
-        <img src="../assets/shots/tasker/1.png" alt="Nell'azione &quot;Shortcut&quot; di Tasker, Split Screen compare tra le opzioni dell'elenco">
-        <figcaption>Nell'azione "Shortcut" di Tasker, Split Screen compare nell'elenco.</figcaption>
-      </figure>
-      <figure>
-        <img src="../assets/shots/tasker/2.png" alt="Split Screen che chiede quale coppia salvata avviare in Tasker">
-        <figcaption>Scegli la coppia salvata che vuoi avviare.</figcaption>
-      </figure>
-    </div>
     <h3>Due finestre della stessa app</h3>
     <p>
       Puoi creare anche una coppia con la stessa app sopra e sotto. Ad esempio, puoi aprire due finestre di Chrome per confrontare pagine diverse oppure affiancare due note di Google Keep (dalla versione 3.1.20, su Android 12L o successivi).
@@ -307,7 +315,7 @@
       Il funzionamento è stato verificato con Chrome, Google Keep, Documenti Google e Fogli Google. In alcune app la seconda finestra non si apre e se ne apre una sola a schermo intero. Inoltre, anche quando se ne aprono due, non possiamo garantire come l'app si comporti al suo interno.
     </p>
     <figure>
-      <img src="../assets/same-app/chrome-x2.webp" alt="Due finestre di Chrome una sopra l'altra, con una pagina su Kyoto in alto e una su Osaka in basso" style="max-width:560px; box-shadow:none;">
+      <img src="../assets/same-app/chrome-x2.webp" alt="Due finestre di Chrome una sopra l'altra, con una pagina su Kyoto in alto e una su Osaka in basso" style="width:100%; max-width:560px; box-shadow:none;">
       <figcaption>Aprendo la coppia compaiono due finestre di Chrome, una sopra l'altra. Un esempio: Kyoto in alto e Osaka in basso, per confrontarle.</figcaption>
     </figure>
   </section>

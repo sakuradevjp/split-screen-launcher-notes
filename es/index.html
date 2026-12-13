@@ -262,11 +262,39 @@
       </span>
     </a>
     <h3>Usarla en el coche</h3>
+    <figure>
+      <img src="../assets/car/maps-music.webp" alt="Pantalla dividida en formato panorámico: indicaciones de Google Maps a la izquierda y YouTube Music a la derecha" style="width:100%; max-width:720px;">
+      <figcaption>Ejemplo en una pantalla panorámica para auto: navegación y música lado a lado.</figcaption>
+    </figure>
     <p>Un caso de uso que no anticipamos: el coche. Un usuario nos contó que usa Split Screen Launcher en la caja de IA con Android de su vehículo, emparejando <strong>Maps + Spotify</strong> para la navegación con música — y cambiando a <strong>Maps + Netflix</strong> para quien va en el asiento del copiloto. Como abrir un par es un solo toque, encaja en un sistema de infoentretenimiento mucho mejor que tener que mantener pulsado el menú de recientes.</p>
+    <p>
+      No mires la pantalla de forma continua ni la operes mientras conduces. Cambia de par solo cuando el vehículo esté detenido y deja los videos únicamente para los pasajeros.
+    </p>
     <div class="callout">
       <strong>Si la usas en un estéreo de coche:</strong> En Android 12 y versiones anteriores, la pantalla dividida usa el Servicio de Accesibilidad. En algunos estéreos de coche, la accesibilidad se desactiva cada vez que se apagan por completo, así que puede que tengas que volver a activarla cada vez. En Android 12L o posterior, la pantalla dividida funciona sin el Servicio de Accesibilidad. Aprovecha la prueba gratuita para comprobar que sigue funcionando después de que el estéreo haya pasado la noche apagado.
     </div>
     <h3>Activa tus pares automáticamente — MacroDroid, Automate, Tasker</h3>
+    <div class="img-row" style="grid-template-columns:1fr 1fr;">
+      <figure>
+        <img src="../assets/shots/macrodroid/1_crop.webp" alt="La lista &quot;Select Shortcut&quot; de MacroDroid mostrando Split Screen entre los accesos directos disponibles">
+        <figcaption>En la acción "Launch Shortcut" de MacroDroid, Split Screen aparece en la lista "Select Shortcut".</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/shots/macrodroid/2_crop.webp" alt="Split Screen preguntando qué par guardado lanzar">
+        <figcaption>El selector de accesos directos muestra entonces los pares guardados de Split Screen para elegir.</figcaption>
+      </figure>
+    </div>
+    <div class="img-row" style="grid-template-columns:1fr 1fr;">
+      <figure>
+        <img src="../assets/shots/tasker/1_crop.webp" alt="La lista &quot;Shortcut&quot; de Tasker mostrando Split Screen entre los accesos disponibles">
+        <figcaption>En la acción "Shortcut" de Tasker, Split Screen aparece en la lista.</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/shots/tasker/2_crop.webp" alt="Split Screen preguntando qué par guardado lanzar">
+        <figcaption>Eliges el par guardado que quieras activar.</figcaption>
+      </figure>
+    </div>
+
     <p>Otro caso de uso que no teníamos previsto llegó desde un rincón completamente distinto: una moto. Un motorista que usaba la app en una tableta montada en el manillar quería que su automatización en MacroDroid abriera un par guardado por sí sola — un macro disparado por el encendido del motor que abre la pantalla dividida sin tocar nada mientras conduce. Esa petición se convirtió en una función. A partir de la versión 3.0.4, un par guardado puede lanzarse a través del selector de accesos directos estándar de Android, de modo que el macro dispara la división igual que dispara cualquier otra acción. Es una función Pro, estrictamente limitada a lanzar tus pares guardados. Si no usas herramientas de automatización esto no te afecta — pero para el sector de usuarios que trabaja con las manos libres y en movimiento, cubre el hueco entre "un toque" y "cero toques".</p>
     <p>Desde MacroDroid, Tasker y Automate puedes activar tus pares guardados.</p>
     <ul style="padding-left: 20px; margin-bottom: 18px; line-height: 1.7;">
@@ -277,26 +305,6 @@
     <p>Cuando se abra la lista, elige <strong>Split Screen</strong> y luego el par que quieras activar.</p>
     <p>En Automate, si usas el bloque <strong>App shortcut start</strong> no podrás guardar el flujo. Usa <strong>App start</strong>.</p>
     <p>Una hora del día. Una conexión Bluetooth. Llegar a casa. Conectar los auriculares. Las apps de automatización pueden abrir un par a partir de todo tipo de disparadores.</p>
-    <div class="img-row">
-      <figure>
-        <img src="../assets/shots/macrodroid/1.png" alt="La lista &quot;Select Shortcut&quot; de MacroDroid mostrando Split Screen entre los accesos directos disponibles">
-        <figcaption>En la acción "Launch Shortcut" de MacroDroid, Split Screen aparece en la lista "Select Shortcut".</figcaption>
-      </figure>
-      <figure>
-        <img src="../assets/shots/macrodroid/2.png" alt="Split Screen preguntando qué par guardado lanzar">
-        <figcaption>El selector de accesos directos muestra entonces los pares guardados de Split Screen para elegir.</figcaption>
-      </figure>
-    </div>
-    <div class="img-row">
-      <figure>
-        <img src="../assets/shots/tasker/1.png" alt="La lista &quot;Shortcut&quot; de Tasker mostrando Split Screen entre los accesos disponibles">
-        <figcaption>En la acción "Shortcut" de Tasker, Split Screen aparece en la lista.</figcaption>
-      </figure>
-      <figure>
-        <img src="../assets/shots/tasker/2.png" alt="Split Screen preguntando qué par guardado lanzar">
-        <figcaption>Eliges el par guardado que quieras activar.</figcaption>
-      </figure>
-    </div>
     <h3>Dos ventanas de la misma app</h3>
     <p>
       También puedes crear un par con la misma app arriba y abajo. Por ejemplo, abrir dos ventanas de Chrome para comparar páginas distintas, o poner dos notas de Google Keep una junto a otra (a partir de la versión 3.1.20, en Android 12L o posterior).
@@ -305,7 +313,7 @@
       Lo hemos comprobado con Chrome, Google Keep, Documentos de Google y Hojas de cálculo de Google. En algunas apps no se abre la segunda ventana y solo se abre una a pantalla completa. Además, aunque se abran las dos, no podemos garantizar cómo se comporte la app dentro de cada ventana.
     </p>
     <figure>
-      <img src="../assets/same-app/chrome-x2.webp" alt="Pantalla con dos ventanas de Chrome, una arriba y otra abajo, con una página de Kioto arriba y una de Osaka abajo" style="max-width:560px; box-shadow:none;">
+      <img src="../assets/same-app/chrome-x2.webp" alt="Pantalla con dos ventanas de Chrome, una arriba y otra abajo, con una página de Kioto arriba y una de Osaka abajo" style="width:100%; max-width:560px; box-shadow:none;">
       <figcaption>Al abrir el par, aparecen dos ventanas de Chrome, una arriba y otra abajo. Ejemplo: Kioto arriba y Osaka abajo para compararlas.</figcaption>
     </figure>
   </section>

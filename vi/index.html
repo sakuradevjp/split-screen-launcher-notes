@@ -258,11 +258,39 @@
       </span>
     </a>
     <h3>Dùng trên xe hơi</h3>
+    <figure>
+      <img src="../assets/car/maps-music.webp" alt="Màn hình chia đôi trên màn hình ngang: chỉ đường Google Maps ở bên trái và YouTube Music ở bên phải" style="width:100%; max-width:720px;">
+      <figcaption>Ví dụ trên màn hình ngang trên ô tô: ứng dụng dẫn đường và nghe nhạc hiển thị cạnh nhau.</figcaption>
+    </figure>
     <p>Một trường hợp dùng mà chúng tôi không ngờ tới: trong xe hơi. Một người dùng cho chúng tôi biết họ chạy Split Screen Launcher trên chiếc Android AI box trên xe của mình, ghép <strong>Maps + Spotify</strong> để dẫn đường kèm nhạc — rồi chuyển sang <strong>Maps + Netflix</strong> cho người ngồi ghế phụ. Vì mở một cặp chỉ là một cú chạm, nó hợp với màn hình trung tâm trên xe hơn hẳn so với việc nhấn giữ lần mò qua menu recents.</p>
+    <p>
+      Vui lòng không nhìn liên tục vào màn hình hoặc thao tác khi đang lái xe. Chỉ chuyển đổi cặp ứng dụng khi xe đã dừng hẳn và chỉ mở video khi có hành khách ngồi ghế phụ xem.
+    </p>
     <div class="callout">
       <strong>Khi dùng trên đầu máy ô tô:</strong> Trên Android 12 trở xuống, chia đôi màn hình dùng Accessibility Service. Một số đầu máy ô tô bị tắt Accessibility Service mỗi khi tắt nguồn hoàn toàn, nên bạn có thể phải bật lại mỗi lần. Trên Android 12L trở lên, chia đôi màn hình hoạt động mà không cần Accessibility Service. Hãy dùng thử miễn phí để kiểm tra xem nó có còn hoạt động sau khi đầu máy đã tắt qua đêm hay không.
     </div>
     <h3>Tự động kích hoạt cặp ứng dụng — MacroDroid, Automate, Tasker</h3>
+    <div class="img-row" style="grid-template-columns:1fr 1fr;">
+      <figure>
+        <img src="../assets/shots/macrodroid/1_crop.webp" alt="Danh sách 'Select Shortcut' của MacroDroid hiển thị Split Screen trong số các phím tắt có sẵn">
+        <figcaption>Trong hành động "Launch Shortcut" của MacroDroid, Split Screen xuất hiện trong danh sách "Select Shortcut".</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/shots/macrodroid/2_crop.webp" alt="Split Screen hỏi cặp đã lưu nào cần mở">
+        <figcaption>Bộ chọn phím tắt sau đó hiển thị các cặp Split Screen đã lưu của bạn để chọn.</figcaption>
+      </figure>
+    </div>
+    <div class="img-row" style="grid-template-columns:1fr 1fr;">
+      <figure>
+        <img src="../assets/shots/tasker/1_crop.webp" alt="Danh sách 'Shortcut' của Tasker hiển thị Split Screen trong số các phím tắt có sẵn">
+        <figcaption>Trong hành động "Shortcut" của Tasker, Split Screen xuất hiện trong danh sách đó.</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/shots/tasker/2_crop.webp" alt="Split Screen hỏi cặp đã lưu nào cần mở">
+        <figcaption>Chọn cặp đã lưu mà bạn muốn khởi chạy.</figcaption>
+      </figure>
+    </div>
+
     <p>Một trường hợp dùng nữa mà chúng tôi không lên kế hoạch đã đến từ một góc hoàn toàn khác: xe máy. Một người lái xe có gắn máy tính bảng trên ghi đông muốn MacroDroid của họ tự động mở một cặp đã lưu — một macro kích hoạt khi bật máy, mở chế độ chia đôi màn hình mà không cần chạm vào gì khi đang đi. Yêu cầu đó trở thành một tính năng. Từ phiên bản 3.0.4, một cặp đã lưu có thể được mở thông qua bộ chọn phím tắt chuẩn của Android, để macro kích hoạt chế độ chia đôi theo cùng cách nó kích hoạt bất kỳ hành động nào khác. Đây là tính năng Pro, chỉ giới hạn ở việc mở các cặp đã lưu sẵn. Nếu bạn không dùng công cụ tự động hóa thì điều này không liên quan — nhưng đối với nhóm người dùng dùng tay rảnh khi đang trên đường, nó lấp khoảng trống giữa "một cú chạm" và "không cú chạm nào".</p>
     <p>Bạn có thể mở cặp đã lưu từ MacroDroid, Tasker và Automate.</p>
     <ul style="padding-left: 20px; margin-bottom: 18px; line-height: 1.7;">
@@ -273,26 +301,6 @@
     <p>Khi danh sách phím tắt hiện ra, chọn Split Screen rồi chọn cặp bạn muốn mở.</p>
     <p>Trong Automate, nếu dùng khối App shortcut start thì không thể lưu luồng (flow). Hãy dùng khối App start.</p>
     <p>Một khung giờ trong ngày. Một kết nối Bluetooth. Về đến nhà. Cắm tai nghe. Các ứng dụng tự động hóa có thể mở một cặp ứng dụng từ đủ loại tác nhân kích hoạt.</p>
-    <div class="img-row">
-      <figure>
-        <img src="../assets/shots/macrodroid/1.png" alt="Danh sách 'Select Shortcut' của MacroDroid hiển thị Split Screen trong số các phím tắt có sẵn">
-        <figcaption>Trong hành động "Launch Shortcut" của MacroDroid, Split Screen xuất hiện trong danh sách "Select Shortcut".</figcaption>
-      </figure>
-      <figure>
-        <img src="../assets/shots/macrodroid/2.png" alt="Split Screen hỏi cặp đã lưu nào cần mở">
-        <figcaption>Bộ chọn phím tắt sau đó hiển thị các cặp Split Screen đã lưu của bạn để chọn.</figcaption>
-      </figure>
-    </div>
-    <div class="img-row">
-      <figure>
-        <img src="../assets/shots/tasker/1.png" alt="Danh sách 'Shortcut' của Tasker hiển thị Split Screen trong số các phím tắt có sẵn">
-        <figcaption>Trong hành động "Shortcut" của Tasker, Split Screen xuất hiện trong danh sách đó.</figcaption>
-      </figure>
-      <figure>
-        <img src="../assets/shots/tasker/2.png" alt="Split Screen hỏi cặp đã lưu nào cần mở">
-        <figcaption>Chọn cặp đã lưu mà bạn muốn khởi chạy.</figcaption>
-      </figure>
-    </div>
     <h3>Mở cùng một ứng dụng ở cả hai nửa</h3>
     <p>
       Bạn cũng có thể tạo cặp với cùng một ứng dụng ở nửa trên và nửa dưới. Ví dụ: mở hai cửa sổ Chrome để so sánh hai trang khác nhau, hoặc đặt hai ghi chú Google Keep cạnh nhau (từ phiên bản 3.1.20, trên Android 12L trở lên).
@@ -301,7 +309,7 @@
       Chúng tôi đã kiểm tra với Chrome, Google Keep, Google Tài liệu và Google Trang tính. Với một số ứng dụng, cửa sổ thứ hai không mở được và chỉ có một cửa sổ mở toàn màn hình. Ngoài ra, ngay cả khi mở được hai cửa sổ, chúng tôi cũng không thể đảm bảo cách ứng dụng đó hoạt động bên trong.
     </p>
     <figure>
-      <img src="../assets/same-app/chrome-x2.webp" alt="Màn hình có hai cửa sổ Chrome trên dưới, trang Kyoto ở trên và trang Osaka ở dưới" style="max-width:560px; box-shadow:none;">
+      <img src="../assets/same-app/chrome-x2.webp" alt="Màn hình có hai cửa sổ Chrome trên dưới, trang Kyoto ở trên và trang Osaka ở dưới" style="width:100%; max-width:560px; box-shadow:none;">
       <figcaption>Mở cặp là có hai cửa sổ Chrome trên dưới. Ví dụ: mở Kyoto ở trên và Osaka ở dưới để so sánh.</figcaption>
     </figure>
   </section>

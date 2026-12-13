@@ -559,13 +559,41 @@
       </span>
     </a>
     <h3>車で使う</h3>
+    <figure>
+      <img src="../assets/car/maps-music.webp" alt="横長の画面の左に Google マップの道順、右に YouTube Music を並べた分割画面" style="width:100%; max-width:720px;">
+      <figcaption>車載の横長の画面で、ナビと音楽を左右に並べた例。</figcaption>
+    </figure>
     <p>
       想定していなかった使い方が 1 つあります：車内です。あるユーザーは、車載の Android AI ボックスで Split Screen Launcher を動かし、ナビと音楽用に <strong>Maps + Spotify</strong> を、助手席の人のために <strong>Maps + Netflix</strong> をペアにして切り替えていると教えてくれました。ペアの起動はワンタップなので、履歴メニューから探して長押しするよりも、車のヘッドユニットにはるかに向いているというわけです。
+    </p>
+    <p>
+      運転中に画面を見続けたり、操作したりしないでください。ペアの切り替えは停車中に行い、動画は助手席の人が見る時だけにしましょう。
     </p>
     <div class="callout">
       <strong>車載ステレオで使う方へ：</strong> Android 12 以前では、分割にユーザー補助サービスを使います。一部の車載ステレオでは、電源が完全に切れるたびにユーザー補助がオフになるため、毎回オンにし直す必要が出ることがあります。Android 12L 以降の機種なら、ユーザー補助を使わずに分割できます。お試し期間のうちに、一晩置いた後も動くか確かめてみてください。
     </div>
     <h3>アプリペアを自動で起動 — MacroDroid・Automate・Tasker</h3>
+    <div class="img-row" style="grid-template-columns:1fr 1fr;">
+      <figure>
+        <img src="../assets/shots/macrodroid/1_crop.webp" alt="MacroDroid の Select Shortcut 一覧に Split Screen が並んでいる画面">
+        <figcaption>MacroDroid の「Launch Shortcut」アクションの、「Select Shortcut」の一覧に Split Screen が出てきます。</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/shots/macrodroid/2_crop.webp" alt="Split Screen がどの保存済みペアを起動するか尋ねる画面">
+        <figcaption>ショートカットに Split Screen の保存済みペアが表示されます。</figcaption>
+      </figure>
+    </div>
+    <div class="img-row" style="grid-template-columns:1fr 1fr;">
+      <figure>
+        <img src="../assets/shots/tasker/1_crop.webp" alt="Tasker の Shortcut 一覧に Split Screen が並んでいる画面">
+        <figcaption>Tasker の「Shortcut」動作の一覧に Split Screen が出てきます。</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/shots/tasker/2_crop.webp" alt="Split Screen がどの保存済みペアを起動するか尋ねる画面">
+        <figcaption>起動したい保存済みのペアを選びます。</figcaption>
+      </figure>
+    </div>
+
     <p>
       想定していなかった使い方は、まったく別のところからもう 1 つ届きました — バイクです。ハンドルにタブレットを取り付けて本アプリを使っているライダーが、MacroDroid の自動化で保存したペアをひとりでに立ち上げたい、と考えていました。エンジン始動をきっかけに、走行中はタップせずに分割を開くマクロです。この要望がそのまま機能になりました。バージョン 3.0.4 から、Android 標準のショートカット選択を通して保存済みペアを起動でき、マクロは他の動作と同じ要領で分割を呼び出せます。Pro 機能で、できるのは保存済みペアの起動に限られます。自動化ツールを使わない人には無縁ですが、ハンズフリーで移動中に使う層には、「ワンタップ」と「ノータップ」の間の隙間を埋める機能です。
     </p>
@@ -586,26 +614,6 @@
     <p>
       時間が来たら、Bluetooth がつながったら、自宅に近づいたら、イヤフォンを挿したら。自動化アプリは、さまざまなきっかけからアプリペアを呼び出せます。
     </p>
-    <div class="img-row">
-      <figure>
-        <img src="../assets/shots/macrodroid/1.png" alt="MacroDroid の Select Shortcut 一覧に Split Screen が並んでいる画面">
-        <figcaption>MacroDroid の「Launch Shortcut」アクションの、「Select Shortcut」の一覧に Split Screen が出てきます。</figcaption>
-      </figure>
-      <figure>
-        <img src="../assets/shots/macrodroid/2.png" alt="Split Screen がどの保存済みペアを起動するか尋ねる画面">
-        <figcaption>ショートカットに Split Screen の保存済みペアが表示されます。</figcaption>
-      </figure>
-    </div>
-    <div class="img-row">
-      <figure>
-        <img src="../assets/shots/tasker/1.png" alt="Tasker の Shortcut 一覧に Split Screen が並んでいる画面">
-        <figcaption>Tasker の「Shortcut」動作の一覧に Split Screen が出てきます。</figcaption>
-      </figure>
-      <figure>
-        <img src="../assets/shots/tasker/2.png" alt="Split Screen がどの保存済みペアを起動するか尋ねる画面">
-        <figcaption>起動したい保存済みのペアを選びます。</figcaption>
-      </figure>
-    </div>
     <h3>同じアプリを 2 つ並べる</h3>
     <p>
       上と下に同じアプリを選んだペアも作れます。Chrome を 2 つ開いて別々のページを見比べたり、Google Keep のメモを 2 枚並べたりできます（バージョン 3.1.20 以降、Android 12L 以降）。
@@ -614,7 +622,7 @@
       動作は、Chrome・Google Keep・Google ドキュメント・Google スプレッドシートで確かめています。アプリによっては 2 つ目が開かず、全画面で 1 つだけ開くことがあります。また、2 つ開いた場合も、そのアプリの中での動作までは保証できません。
     </p>
     <figure>
-      <img src="../assets/same-app/chrome-x2.webp" alt="Chrome を上下に 2 つ開いた画面と、上で京都、下で大阪のページを開いた画面" style="max-width:560px; box-shadow:none;">
+      <img src="../assets/same-app/chrome-x2.webp" alt="Chrome を上下に 2 つ開いた画面と、上で京都、下で大阪のページを開いた画面" style="width:100%; max-width:560px; box-shadow:none;">
       <figcaption>ペアを開くと Chrome が上下に 2 つ。上で京都、下で大阪をそれぞれ開いて見比べた例。</figcaption>
     </figure>
   </section>

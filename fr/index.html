@@ -258,11 +258,39 @@
       </span>
     </a>
     <h3>Utiliser l'appli en voiture</h3>
+    <figure>
+      <img src="../assets/car/maps-music.webp" alt="Écran partagé sur un affichage large : itinéraire Google Maps à gauche et YouTube Music à droite" style="width:100%; max-width:720px;">
+      <figcaption>Exemple sur un écran large embarqué : navigation et musique côte à côte.</figcaption>
+    </figure>
     <p>Un cas d'usage que nous n'avions pas anticipé : la voiture. Un utilisateur nous a raconté qu'il fait tourner Split Screen Launcher sur le système d'infodivertissement Android de son véhicule, en associant <strong>Maps + Spotify</strong> pour la navigation avec de la musique — et en basculant sur <strong>Maps + Netflix</strong> pour la personne installée côté passager. Comme lancer une paire tient en un seul tap, ça convient bien mieux à un système embarqué que de naviguer par appui long dans le menu des récents.</p>
+    <p>
+      Ne gardez pas les yeux sur l'écran et ne le manipulez pas en conduisant. Changez de paire uniquement à l'arrêt et réservez les vidéos aux passagers.
+    </p>
     <div class="callout">
       <strong>Utilisation sur un autoradio :</strong> Sur Android 12 et versions antérieures, l'écran partagé passe par le service d'accessibilité. Sur certains autoradios, le service d'accessibilité est désactivé à chaque extinction complète ; il peut donc arriver que vous deviez le réactiver à chaque fois. Sur Android 12L ou version ultérieure, l'écran partagé fonctionne sans le service d'accessibilité. Profitez de l'essai gratuit pour vérifier que tout fonctionne encore après que l'autoradio est resté éteint toute une nuit.
     </div>
     <h3>Déclenchez vos paires automatiquement — MacroDroid, Automate, Tasker</h3>
+    <div class="img-row" style="grid-template-columns:1fr 1fr;">
+      <figure>
+        <img src="../assets/shots/macrodroid/1_crop.webp" alt="La liste « Select Shortcut » de MacroDroid affichant Split Screen parmi les raccourcis disponibles">
+        <figcaption>Dans l'action « Launch Shortcut » de MacroDroid, Split Screen apparaît dans la liste « Select Shortcut ».</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/shots/macrodroid/2_crop.webp" alt="Split Screen demandant quelle paire sauvegardée lancer">
+        <figcaption>Le sélecteur de raccourcis affiche ensuite les paires Split Screen sauvegardées parmi lesquelles choisir.</figcaption>
+      </figure>
+    </div>
+    <div class="img-row" style="grid-template-columns:1fr 1fr;">
+      <figure>
+        <img src="../assets/shots/tasker/1_crop.webp" alt="La liste « Shortcut » de Tasker affichant Split Screen parmi les raccourcis disponibles">
+        <figcaption>Dans l'action « Shortcut » de Tasker, Split Screen apparaît dans la liste.</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/shots/tasker/2_crop.webp" alt="Split Screen demandant quelle paire sauvegardée lancer">
+        <figcaption>Vous choisissez la paire sauvegardée que vous souhaitez lancer.</figcaption>
+      </figure>
+    </div>
+
     <p>Un autre cas d'usage inattendu nous est parvenu d'un horizon complètement différent : la moto. Un pilote utilisant l'appli sur une tablette fixée au guidon voulait que son automatisation MacroDroid affiche d'elle-même une paire sauvegardée — un macro déclenché par le démarrage du moteur, qui ouvre l'écran partagé sans aucun tap pendant le trajet. Cette demande est devenue une fonctionnalité. Depuis la version 3.0.4, une paire sauvegardée peut être lancée via le sélecteur de raccourcis standard d'Android, de sorte qu'un macro déclenche l'écran partagé exactement comme il déclenche n'importe quelle autre action. C'est une fonction Pro, strictement limitée au lancement de vos paires préenregistrées. Si vous n'utilisez pas d'outils d'automatisation, cela ne vous concerne pas — mais pour la frange de nos utilisateurs qui conduisent en mode mains libres, c'est ce qui comble l'écart entre « un tap » et « zéro tap ».</p>
     <p>Vous pouvez déclencher vos paires sauvegardées depuis MacroDroid, Tasker et Automate.</p>
     <ul style="padding-left: 20px; margin-bottom: 18px; line-height: 1.7;">
@@ -273,26 +301,6 @@
     <p>Une fois la liste ouverte, choisissez <strong>Split Screen</strong>, puis sélectionnez la paire que vous souhaitez ouvrir.</p>
     <p>Dans Automate, utiliser le bloc <strong>App shortcut start</strong> empêche l'enregistrement du flux. Utilisez <strong>App start</strong>.</p>
     <p>Une heure précise. Une connexion Bluetooth. L'arrivée à la maison. Le branchement d'écouteurs. Les applis d'automatisation peuvent afficher une paire à partir de toutes sortes de déclencheurs.</p>
-    <div class="img-row">
-      <figure>
-        <img src="../assets/shots/macrodroid/1.png" alt="La liste « Select Shortcut » de MacroDroid affichant Split Screen parmi les raccourcis disponibles">
-        <figcaption>Dans l'action « Launch Shortcut » de MacroDroid, Split Screen apparaît dans la liste « Select Shortcut ».</figcaption>
-      </figure>
-      <figure>
-        <img src="../assets/shots/macrodroid/2.png" alt="Split Screen demandant quelle paire sauvegardée lancer">
-        <figcaption>Le sélecteur de raccourcis affiche ensuite les paires Split Screen sauvegardées parmi lesquelles choisir.</figcaption>
-      </figure>
-    </div>
-    <div class="img-row">
-      <figure>
-        <img src="../assets/shots/tasker/1.png" alt="La liste « Shortcut » de Tasker affichant Split Screen parmi les raccourcis disponibles">
-        <figcaption>Dans l'action « Shortcut » de Tasker, Split Screen apparaît dans la liste.</figcaption>
-      </figure>
-      <figure>
-        <img src="../assets/shots/tasker/2.png" alt="Split Screen demandant quelle paire sauvegardée lancer">
-        <figcaption>Vous choisissez la paire sauvegardée que vous souhaitez lancer.</figcaption>
-      </figure>
-    </div>
     <h3>Ouvrir deux fois la même appli</h3>
     <p>
       Vous pouvez aussi créer une paire avec la même appli en haut et en bas. Par exemple, ouvrir deux fois Chrome pour comparer deux pages, ou afficher deux notes Google Keep côte à côte (à partir de la version 3.1.20, sous Android 12L ou plus récent).
@@ -301,7 +309,7 @@
       Nous avons vérifié le fonctionnement avec Chrome, Google Keep, Google Docs et Google Sheets. Selon l'appli, la seconde fenêtre peut ne pas s'ouvrir : une seule appli s'ouvre alors en plein écran. Et même quand les deux fenêtres s'ouvrent, nous ne pouvons pas garantir le comportement à l'intérieur de l'appli.
     </p>
     <figure>
-      <img src="../assets/same-app/chrome-x2.webp" alt="Chrome ouvert deux fois, en haut et en bas de l'écran, avec une page sur Kyoto en haut et une page sur Osaka en bas" style="max-width:560px; box-shadow:none;">
+      <img src="../assets/same-app/chrome-x2.webp" alt="Chrome ouvert deux fois, en haut et en bas de l'écran, avec une page sur Kyoto en haut et une page sur Osaka en bas" style="width:100%; max-width:560px; box-shadow:none;">
       <figcaption>Une fois la paire ouverte, Chrome apparaît deux fois, en haut et en bas. Exemple : Kyoto en haut, Osaka en bas, pour les comparer.</figcaption>
     </figure>
   </section>
