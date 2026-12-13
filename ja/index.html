@@ -573,6 +573,15 @@
       <strong>車載ステレオで使う方へ：</strong> Android 12 以前では、分割にユーザー補助サービスを使います。一部の車載ステレオでは、電源が完全に切れるたびにユーザー補助がオフになるため、毎回オンにし直す必要が出ることがあります。Android 12L 以降の機種なら、ユーザー補助を使わずに分割できます。お試し期間のうちに、一晩置いた後も動くか確かめてみてください。
     </div>
     <h3>アプリペアを自動で起動 — MacroDroid・Automate・Tasker</h3>
+    <ul style="padding-left: 20px; margin-bottom: 12px; line-height: 1.7;">
+      <li><strong>エンジンをかけたら</strong> → ナビと音楽</li>
+      <li><strong>イヤフォンを挿したら</strong> → 動画と SNS</li>
+      <li><strong>朝 7 時になったら</strong> → ニュースと天気</li>
+      <li><strong>家に着いたら</strong> → 動画配信とチャット</li>
+    </ul>
+    <p>
+      保存したペアが、ひとりでに分割で開きます。MacroDroid・Tasker・Automate などの自動化アプリから使えます（Pro 機能・バージョン 3.0.4 以降）。
+    </p>
     <div class="img-row" style="grid-template-columns:1fr 1fr;">
       <figure>
         <img src="../assets/shots/macrodroid/1_crop.webp" alt="MacroDroid の Select Shortcut 一覧に Split Screen が並んでいる画面">
@@ -594,12 +603,6 @@
       </figure>
     </div>
 
-    <p>
-      想定していなかった使い方は、まったく別のところからもう 1 つ届きました — バイクです。ハンドルにタブレットを取り付けて本アプリを使っているライダーが、MacroDroid の自動化で保存したペアをひとりでに立ち上げたい、と考えていました。エンジン始動をきっかけに、走行中はタップせずに分割を開くマクロです。この要望がそのまま機能になりました。バージョン 3.0.4 から、Android 標準のショートカット選択を通して保存済みペアを起動でき、マクロは他の動作と同じ要領で分割を呼び出せます。Pro 機能で、できるのは保存済みペアの起動に限られます。自動化ツールを使わない人には無縁ですが、ハンズフリーで移動中に使う層には、「ワンタップ」と「ノータップ」の間の隙間を埋める機能です。
-    </p>
-    <p>
-      MacroDroid、Tasker、Automate から、保存したペアを呼び出せます。
-    </p>
     <ul style="padding-left: 20px; margin-bottom: 18px; line-height: 1.7;">
       <li><strong>MacroDroid</strong> — アクションを追加 → アプリ → ショートカットを起動</li>
       <li><strong>Tasker</strong> — 動作を追加 → App → Shortcut → Choose</li>
@@ -610,9 +613,6 @@
     </p>
     <p>
       Automate で <strong>App shortcut start</strong> ブロックを使うとフローを保存できません。<strong>App start</strong> を使ってください。
-    </p>
-    <p>
-      時間が来たら、Bluetooth がつながったら、自宅に近づいたら、イヤフォンを挿したら。自動化アプリは、さまざまなきっかけからアプリペアを呼び出せます。
     </p>
     <h3>同じアプリを 2 つ並べる</h3>
     <p>

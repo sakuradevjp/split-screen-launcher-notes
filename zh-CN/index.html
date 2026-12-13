@@ -270,6 +270,15 @@
       <strong>在车机上使用的朋友：</strong> 在 Android 12 及更早版本上，分屏需要用到无障碍服务。部分车机每次完全断电后，无障碍服务会被关闭，所以可能需要每次重新开启。在 Android 12L 及更高版本上，分屏无需无障碍服务。建议在免费试用期内，确认车机关机过夜后分屏是否仍能正常使用。
     </div>
     <h3>自动触发应用对 — MacroDroid、Automate、Tasker</h3>
+    <ul style="padding-left: 20px; margin-bottom: 12px; line-height: 1.7;">
+      <li><strong>发动汽车时</strong> → 导航与音乐</li>
+      <li><strong>插入耳机时</strong> → 视频与社交</li>
+      <li><strong>早上 7 点</strong> → 新闻与天气</li>
+      <li><strong>到家时</strong> → 流媒体与聊天</li>
+    </ul>
+    <p>
+      保存的应用对会自动以分屏模式打开。可通过 MacroDroid、Tasker、Automate 等自动化应用触发（Pro 功能，3.0.4 及以上版本）。
+    </p>
     <div class="img-row" style="grid-template-columns:1fr 1fr;">
       <figure>
         <img src="../assets/shots/macrodroid/1_crop.webp" alt="MacroDroid 的"Select Shortcut"列表，显示 Split Screen 出现在可用快捷方式中">
@@ -290,9 +299,6 @@
         <figcaption>选择你想启动的已保存应用对。</figcaption>
       </figure>
     </div>
-
-    <p>另一个完全没料到的使用场景来自截然不同的角落：摩托车。一位把平板固定在车把上使用本应用的骑手，希望 MacroDroid 自动化能自行唤起一个已保存的应用对——一个由点火触发的宏，在行驶时无需任何点击就能打开分屏。这个需求直接变成了一个功能。从 3.0.4 版本起，已保存的应用对可以通过 Android 标准的快捷方式选择器来启动，宏就能像触发其他动作一样触发分屏。这是一项 Pro 功能，严格限于启动你预先保存好的应用对。不用自动化工具的用户对此不会有感知——但对于骑行途中需要免提操作的那部分用户来说，它填补了"一键"和"零点击"之间的空缺。</p>
-    <p>你可以从 MacroDroid、Tasker、Automate 启动已保存的应用对。</p>
     <ul style="padding-left: 20px; margin-bottom: 18px; line-height: 1.7;">
       <li><strong>MacroDroid</strong> — 添加动作 → 应用 → 启动快捷方式</li>
       <li><strong>Tasker</strong> — 添加动作 → App → Shortcut → Choose</li>
@@ -300,7 +306,6 @@
     </ul>
     <p>列表打开后，选择 Split Screen，然后选择你想启动的应用对。</p>
     <p>在 Automate 中，如果使用 App shortcut start 模块，流程将无法保存。请使用 App start。</p>
-    <p>某个时间点。一次 Bluetooth 连接。到家。插上耳机。自动化应用可以从各式各样的触发条件唤起一个应用对。</p>
     <h3>并排打开两个相同的应用</h3>
     <p>
       上下两侧也可以选择同一个应用来创建应用对。例如打开两个 Chrome，对比查看不同的网页，或者并排放两张 Google Keep 笔记（3.1.20 及以上版本，Android 12L 及以上）。
