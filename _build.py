@@ -45,6 +45,14 @@ def notes_url(slug: str) -> str:
     return f"{BASE_URL}/" if slug == "" else f"{BASE_URL}/{slug}/"
 
 
+def legal_link(hreflang: str) -> str:
+    """Footer link to the Japanese commerce-law notice (ja/legal/). Japanese page only."""
+    if hreflang != "ja":
+        return ""
+    return ('\n      &nbsp;·&nbsp;\n'
+            f'      <a href="{BASE_URL}/ja/legal/">特定商取引法に基づく表記</a>')
+
+
 def html_escape(s: str) -> str:
     return (s.replace("&", "&amp;")
              .replace("<", "&lt;")
@@ -498,6 +506,7 @@ def build_locale(play_locale, slug, hreflang, _name, direction, play_hl):
         "ASSET_BASE": asset_base(slug),
         "PLAY_HL": play_hl,
         "NOTES_LINK": notes_url(slug),
+        "LEGAL_LINK": legal_link(hreflang),
         "CTA_GET": html_escape(ui["CTA_GET"]),
         "CTA_NOTES": html_escape(ui["CTA_NOTES"]),
         "FINAL_CTA_LEAD": html_escape(ui["FINAL_CTA_LEAD"]),
